@@ -4,7 +4,7 @@
   "en": "Change of Operating Company | Motitown"
  },
  "banner": {
-  "ja": "運営会社変更のお知らせ",
+  "ja": "運営会社変更",
   "en": "Change of Operating Company"
  },
  "segments": [
@@ -20,12 +20,12 @@
   },
   {
    "tag": "p",
-   "ja": "2026年12月1日（日本時間）から、モチタン・モチスピの運営会社が、株式会社Astran から Astran Inc.（米国）に変わりました。あわせて、利用規約とプライバシーポリシーを改定しました。",
+   "ja": "2026年12月1日（日本時間）より、モチタン・モチスピの運営会社が、株式会社Astran から Astran Inc.（米国）に変更となりました。あわせて、利用規約とプライバシーポリシーを改定しました。",
    "en": "As of December 1, 2026 (Japan Standard Time), Motitan and Motispi are operated by Astran Inc. (United States) instead of Astran K.K. (Japan). We have also updated our Terms of Service and Privacy Policy."
   },
   {
    "tag": "h2",
-   "ja": "変わること",
+   "ja": "変更となる点",
    "en": "What changes"
   },
   {
@@ -45,8 +45,13 @@
   },
   {
    "tag": "h2",
-   "ja": "変わらないこと",
+   "ja": "変更のない点",
    "en": "What stays the same"
+  },
+  {
+   "tag": "p",
+   "ja": "以下の点について変更はありません。手続きは不要です。",
+   "en": "Nothing changes for the following. No action is needed."
   },
   {
    "tag": "li",
@@ -60,8 +65,8 @@
   },
   {
    "tag": "li",
-   "ja": "アプリの使い方（お手続きは不要です）",
-   "en": "How you use the apps (no action is needed)"
+   "ja": "アプリの使い方",
+   "en": "How you use the apps"
   },
   {
    "tag": "h2",
@@ -100,7 +105,7 @@
   },
   {
    "tag": "attr:alt",
-   "ja": "運営会社変更のお知らせ",
+   "ja": "運営会社変更",
    "en": "Change of Operating Company"
   }
  ]
