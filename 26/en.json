@@ -1,0 +1,107 @@
+{
+ "title": {
+  "ja": "【モチタン・モチスピ】運営会社変更のお知らせ｜モチタウン",
+  "en": "Change of Operating Company | Motitown"
+ },
+ "banner": {
+  "ja": "運営会社変更のお知らせ",
+  "en": "Change of Operating Company"
+ },
+ "segments": [
+  {
+   "tag": "h1",
+   "ja": "運営会社変更のお知らせ",
+   "en": "Change of Operating Company"
+  },
+  {
+   "tag": "p",
+   "ja": "モチタン・モチスピを開発している神谷です。",
+   "en": "Hi, this is Kamiya, the developer of Motitan and Motispi."
+  },
+  {
+   "tag": "p",
+   "ja": "2026年12月1日（日本時間）から、モチタン・モチスピの運営会社が、株式会社Astran から Astran Inc.（米国）に変わりました。あわせて、利用規約とプライバシーポリシーを改定しました。",
+   "en": "As of December 1, 2026 (Japan Standard Time), Motitan and Motispi are operated by Astran Inc. (United States) instead of Astran K.K. (Japan). We have also updated our Terms of Service and Privacy Policy."
+  },
+  {
+   "tag": "h2",
+   "ja": "変わること",
+   "en": "What changes"
+  },
+  {
+   "tag": "li",
+   "ja": "利用規約：契約の相手が Astran Inc. になります。",
+   "en": "Terms of Service: Your agreement is now with Astran Inc."
+  },
+  {
+   "tag": "li",
+   "ja": "プライバシーポリシー：みなさまの情報を取得・管理する会社が Astran Inc. になります。株式会社Astran は、Astran Inc. から委託を受けて、引き続き開発・運営を行います。情報を使う目的は変わりません。",
+   "en": "Privacy Policy: Astran Inc. now collects and manages your information. Astran K.K. continues to develop and run the apps on behalf of Astran Inc. How we use your information stays the same."
+  },
+  {
+   "tag": "li",
+   "ja": "特定商取引法・資金決済法に基づく表示：販売事業者と発行者が Astran Inc. になります。",
+   "en": "Legal notices under Japanese law (the Specified Commercial Transactions Act and the Payment Services Act): The seller and the issuer are now Astran Inc."
+  },
+  {
+   "tag": "h2",
+   "ja": "変わらないこと",
+   "en": "What stays the same"
+  },
+  {
+   "tag": "li",
+   "ja": "アカウントと学習データ",
+   "en": "Your account and learning data"
+  },
+  {
+   "tag": "li",
+   "ja": "購入済みのアイテムやプラン、料金",
+   "en": "Items and plans you have purchased, and prices"
+  },
+  {
+   "tag": "li",
+   "ja": "アプリの使い方（お手続きは不要です）",
+   "en": "How you use the apps (no action is needed)"
+  },
+  {
+   "tag": "h2",
+   "ja": "改定した文書",
+   "en": "Updated documents"
+  },
+  {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/riyokiyaku\">モチタン利用規約</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/riyokiyaku\">Motitan Terms of Service</a>"
+  },
+  {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/riyokiyaku/motispi\">モチスピ利用規約</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/riyokiyaku/motispi\">Motispi Terms of Service</a>"
+  },
+  {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/motitan\">モチタン プライバシーポリシー</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/motitan\">Motitan Privacy Policy</a>"
+  },
+  {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/motispi\">モチスピ プライバシーポリシー</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/motispi\">Motispi Privacy Policy</a>"
+  },
+  {
+   "tag": "p",
+   "ja": "開発者 神谷創",
+   "en": "Sou Kamiya, Developer"
+  },
+  {
+   "tag": "attr:content",
+   "ja": "運営会社変更のお知らせ",
+   "en": "Change of Operating Company"
+  },
+  {
+   "tag": "attr:alt",
+   "ja": "運営会社変更のお知らせ",
+   "en": "Change of Operating Company"
+  }
+ ]
+}
