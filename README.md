@@ -113,7 +113,7 @@ Figma「モチタンUI」の `20260930_noteキャンペーン_…_完成版` セ
 | `motitan` / `motispi` | プライバシーポリシー（モチタン／モチスピ） | ○ |
 | `tokuteisyoho` / `shikinkessaiho` | 特定商取引法・資金決済法に基づく表示 | ○ |
 | `data-usage` | Apple/Google 連携により取得する個人情報 | ○ |
-| `us-privacy` | Privacy Policy (United States)。米国のストアの利用者向け・英語のみ。本文の正本は `en.html`、`index.html` と `en/…/index.html` は同じ内容の生成物（モチタン・モチスピのプライバシーポリシー冒頭からリンク） | —（リンク経由） |
+| `us-privacy` | Privacy Policy (United States)。米国のストアの利用者向け・英語のみ。本文の正本は `en.html` の 1 本だけ。`index.html` と `en/…/index.html` は `python3 scripts/en/build_us_privacy.py` が作る同じ内容の生成物で、手で編集しない（モチタン・モチスピのプライバシーポリシー冒頭からリンク） | —（リンク経由） |
 | `astran-privacy` / `external-transmission` | Astran プライバシーポリシー・外部送信ポリシー（会社全体。astran.jp のフッターのリンク先） | — |
 | `../license` | ライセンス | ○ |
 
