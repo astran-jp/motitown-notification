@@ -1,7 +1,7 @@
 {
  "title": {
-  "ja": "【モチタン・モチスピ】利用規約の改定｜モチタウン",
-  "en": "Terms of Service Update | Motitown"
+  "ja": "【モチタン・モチスピ】利用規約とプライバシーポリシーを改定しました｜モチタウン",
+  "en": "Updates to Our Terms of Service and Privacy Policy | Motitown"
  },
  "banner": {
   "ja": "利用規約の改定",
@@ -10,8 +10,8 @@
  "segments": [
   {
    "tag": "h1",
-   "ja": "利用規約の改定",
-   "en": "Terms of Service Update"
+   "ja": "利用規約とプライバシーポリシーを改定しました",
+   "en": "Updates to Our Terms of Service and Privacy Policy"
   },
   {
    "tag": "p",
@@ -20,8 +20,8 @@
   },
   {
    "tag": "p",
-   "ja": "2026年12月1日（日本時間）に、利用規約とプライバシーポリシーを改定しました。<br>運営会社が、株式会社Astran から Astran Inc.（米国）に変わります。",
-   "en": "On December 1, 2026 (Japan Standard Time), we updated our Terms of Service and Privacy Policy.<br>The operating company is changing from Astran K.K. (Japan) to Astran Inc. (United States)."
+   "ja": "2026年12月1日（日本時間）より、運営会社が、株式会社Astran から Astran Inc.（米国）に変わります。",
+   "en": "As of December 1, 2026 (Japan Standard Time), the operating company is changing from Astran K.K. (Japan) to Astran Inc. (United States)."
   },
   {
    "tag": "p",
@@ -75,8 +75,8 @@
   },
   {
    "tag": "attr:content",
-   "ja": "利用規約の改定",
-   "en": "Terms of Service Update"
+   "ja": "利用規約とプライバシーポリシーを改定しました",
+   "en": "Updates to Our Terms of Service and Privacy Policy"
   },
   {
    "tag": "attr:alt",
