@@ -1,17 +1,17 @@
 {
  "title": {
-  "ja": "【モチタン・モチスピ】運営会社変更のお知らせ｜モチタウン",
-  "en": "Change of Operating Company | Motitown"
+  "ja": "【モチタン・モチスピ】利用規約の改定｜モチタウン",
+  "en": "Terms of Service Update | Motitown"
  },
  "banner": {
-  "ja": "運営会社変更",
-  "en": "Change of Operating Company"
+  "ja": "利用規約の改定",
+  "en": "Terms of Service Update"
  },
  "segments": [
   {
    "tag": "h1",
-   "ja": "運営会社変更のお知らせ",
-   "en": "Change of Operating Company"
+   "ja": "利用規約の改定",
+   "en": "Terms of Service Update"
   },
   {
    "tag": "p",
@@ -20,53 +20,13 @@
   },
   {
    "tag": "p",
-   "ja": "2026年12月1日（日本時間）より、モチタン・モチスピの運営会社が、株式会社Astran から Astran Inc.（米国）に変更となりました。あわせて、利用規約とプライバシーポリシーを改定しました。",
-   "en": "As of December 1, 2026 (Japan Standard Time), Motitan and Motispi are operated by Astran Inc. (United States) instead of Astran K.K. (Japan). We have also updated our Terms of Service and Privacy Policy."
-  },
-  {
-   "tag": "h2",
-   "ja": "変更となる点",
-   "en": "What changes"
-  },
-  {
-   "tag": "li",
-   "ja": "利用規約：契約の相手が Astran Inc. になります。",
-   "en": "Terms of Service: Your agreement is now with Astran Inc."
-  },
-  {
-   "tag": "li",
-   "ja": "プライバシーポリシー：みなさまの情報を取得・管理する会社が Astran Inc. になります。株式会社Astran は、Astran Inc. から委託を受けて、引き続き開発・運営を行います。情報を使う目的は変わりません。",
-   "en": "Privacy Policy: Astran Inc. now collects and manages your information. Astran K.K. continues to develop and run the apps on behalf of Astran Inc. How we use your information stays the same."
-  },
-  {
-   "tag": "li",
-   "ja": "特定商取引法・資金決済法に基づく表示：販売事業者と発行者が Astran Inc. になります。",
-   "en": "Legal notices under Japanese law (the Specified Commercial Transactions Act and the Payment Services Act): The seller and the issuer are now Astran Inc."
-  },
-  {
-   "tag": "h2",
-   "ja": "変更のない点",
-   "en": "What stays the same"
+   "ja": "2026年12月1日（日本時間）に、利用規約とプライバシーポリシーを改定しました。<br>運営会社が、株式会社Astran から Astran Inc.（米国）に変わります。",
+   "en": "On December 1, 2026 (Japan Standard Time), we updated our Terms of Service and Privacy Policy.<br>The operating company is changing from Astran K.K. (Japan) to Astran Inc. (United States)."
   },
   {
    "tag": "p",
-   "ja": "以下の点について変更はありません。手続きは不要です。",
-   "en": "Nothing changes for the following. No action is needed."
-  },
-  {
-   "tag": "li",
-   "ja": "アカウントと学習データ",
-   "en": "Your account and learning data"
-  },
-  {
-   "tag": "li",
-   "ja": "購入済みのアイテムやプラン、料金",
-   "en": "Items and plans you have purchased, and prices"
-  },
-  {
-   "tag": "li",
-   "ja": "アプリの使い方",
-   "en": "How you use the apps"
+   "ja": "アカウントや学習データ、購入済みのアイテムやプラン、アプリの使い方に変更はありません。手続きも不要です。",
+   "en": "Nothing changes for your account, learning data, purchased items and plans, or how you use the apps. No action is needed."
   },
   {
    "tag": "h2",
@@ -94,19 +54,34 @@
    "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/motispi\">Motispi Privacy Policy</a>"
   },
   {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/us-privacy\">Privacy Policy (United States)（米国のストアからご利用の方）</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/us-privacy\">Privacy Policy (United States) (for users of the U.S. app stores)</a>"
+  },
+  {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/tokuteisyoho\">特定商取引法に基づく表示</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/tokuteisyoho\">Disclosure Based on the Act on Specified Commercial Transactions</a>"
+  },
+  {
+   "tag": "li",
+   "ja": "<a href=\"https://motitown.com/notification/document/legal-privacy/shikinkessaiho\">資金決済法に基づく表示</a>",
+   "en": "<a href=\"https://motitown.com/notification/en/document/legal-privacy/shikinkessaiho\">Disclosure Based on the Payment Services Act</a>"
+  },
+  {
    "tag": "p",
    "ja": "開発者 神谷創",
    "en": "Sou Kamiya, Developer"
   },
   {
    "tag": "attr:content",
-   "ja": "運営会社変更のお知らせ",
-   "en": "Change of Operating Company"
+   "ja": "利用規約の改定",
+   "en": "Terms of Service Update"
   },
   {
    "tag": "attr:alt",
-   "ja": "運営会社変更",
-   "en": "Change of Operating Company"
+   "ja": "利用規約の改定",
+   "en": "Terms of Service Update"
   }
  ]
 }
