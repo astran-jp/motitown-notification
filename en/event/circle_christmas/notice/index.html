@@ -6,148 +6,305 @@
 <link rel="icon" type="image/png" href="/favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Circle Event "Christmas Ranking" | MotiTown</title>
-<meta property="og:title" content="Circle Event "Christmas Ranking"">
+<meta property="og:title" content="Circle Event &quot;Christmas Ranking&quot;">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0f2a24;--bg2:#163a31;--fg:#f4f1e8;--muted:#b9c9bf;--gold:#ffcf5a;--red:#e0484d;--line:rgba(255,255,255,.14)}
-  *{box-sizing:border-box}html,body{margin:0;padding:0}img{max-width:100%;display:block}
+  :root{--bg:#0c231f;--bg2:#14362e;--fg:#f6f2e7;--muted:#b9cabf;--gold:#ffcf5a;--red:#d9444b;--cream:#fff6e6;--ink:#3b2b16;--ink2:#7a6648;--line:rgba(255,255,255,.14)}
+  *{box-sizing:border-box}html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  img{max-width:100%;height:auto;display:block}
   body{background:var(--bg);color:var(--fg);font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;-webkit-font-smoothing:antialiased;word-break:break-word;line-height:1.75}
   .wrap{width:100%;max-width:430px;margin:0 auto;background:var(--bg);overflow:hidden}
+  .nb{display:inline-block}
+
+  /* Key visual and event period */
+  .kv{margin:0}
   .kv img{width:100%}
-  .ribbon{background:var(--red);color:#fff;text-align:center;font-weight:900;font-size:16px;padding:8px 0;letter-spacing:.04em}
-  .lead{padding:20px 20px 4px;font-size:15px;line-height:1.95}
-  .lead b{color:var(--gold)}
-  .sec{padding:24px 20px 6px}
-  h2{font-size:17px;font-weight:900;margin:0 0 12px;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
-  h2::before{content:"";width:6px;height:22px;background:var(--gold);border-radius:3px}
-  .card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
-  .card ol,.card ul{margin:0;padding-left:1.3em;font-size:14px}
-  .card li{margin-bottom:8px}
-  .card li b{color:var(--gold)}
-  .note{font-size:11px;color:var(--muted);margin:10px 0 0;line-height:1.7}
-  .tiers{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:4px 0 14px;text-align:center}
-  .tiers img{width:100%;aspect-ratio:1;object-fit:contain}
-  .tiers b{display:block;font-size:11px;line-height:1.3}
-  .tiers small{display:block;font-size:10px;color:var(--muted)}
-  .reward{margin:0 0 14px}
-  .reward h3{margin:0 0 8px;font-size:14px;font-weight:900;color:var(--gold)}
-  .items{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .items div{background:rgba(255,255,255,.06);border-radius:12px;padding:6px 4px 8px;text-align:center}
-  .items img{width:100%;aspect-ratio:1;object-fit:contain}
-  .items img.wide{aspect-ratio:4/3;object-fit:cover;border-radius:8px}
-  .items b{display:block;font-size:12px;font-weight:700;line-height:1.35;margin-top:4px}
-  .gems{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center;margin:0 0 6px}
-  .gems div{background:rgba(255,255,255,.06);border-radius:10px;padding:6px 0}
-  .gems b{display:block;font-size:20px;font-weight:900;color:#fff;line-height:1.1}
-  .gems small{font-size:10px;color:var(--muted)}
-  .stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
-  .tower{display:flex;gap:14px;align-items:center}
-  .tower img{width:90px;flex:none}
-  .tower p{margin:0;font-size:14px}
-  .plaza{border-radius:12px;margin-bottom:12px}
-  .foot{padding:28px 20px 36px;text-align:center;font-size:13px;color:var(--muted)}
-  .foot b{display:block;color:#fff;font-size:16px;font-weight:900;margin-bottom:8px}
+  .when{margin:0;padding:9px 10px 10px;background:var(--red);color:#fff;text-align:center;font-size:16px;font-weight:900;line-height:1.5;letter-spacing:.02em}
+  .when span{display:inline-block;white-space:nowrap}
+  .when .k{margin-right:6px;padding:1px 9px;border-radius:999px;background:#fff;color:var(--red);font-size:11px;letter-spacing:.08em;vertical-align:2px}
+  .when small{font-size:11px;font-weight:700}
+
+  /* String lights */
+  .lights{height:16px;background-image:radial-gradient(circle at 12px 8px,#ffcf5a 3px,rgba(255,207,90,0) 4.5px),radial-gradient(circle at 36px 10px,#ef5a5f 3px,rgba(239,90,95,0) 4.5px),radial-gradient(circle at 60px 8px,#8fe0ae 3px,rgba(143,224,174,0) 4.5px),linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,.28));background-size:72px 16px,72px 16px,72px 16px,100% 1px;background-position:0 0,0 0,0 0,0 4px;background-repeat:repeat-x,repeat-x,repeat-x,no-repeat}
+
+  /* Opening: the plaza tree and the first present */
+  .show{padding:0 14px 8px;background:linear-gradient(180deg,#0b1a3a 0%,#0c2133 55%,#0c231f 100%)}
+  .show .lights{margin:0 -14px 14px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .stage,.gift{position:relative;display:flex;flex-direction:column;min-width:0;margin:0;border-radius:18px;overflow:hidden}
+  .stage{border:1px solid rgba(255,255,255,.2);background-color:#12265a;background-image:radial-gradient(ellipse at 50% 80%,rgba(255,207,90,.38) 0%,rgba(255,207,90,0) 60%),linear-gradient(180deg,#16306b 0%,#0f2150 60%,#17403f 100%)}
+  .stage::before{content:"";position:absolute;left:0;right:0;top:-120px;bottom:0;background-image:radial-gradient(circle at 20px 30px,#fff 1.5px,rgba(255,255,255,0) 2px),radial-gradient(circle at 80px 10px,rgba(255,255,255,.8) 1px,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 60px 70px,#fff 1px,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 105px 95px,rgba(255,255,255,.7) 1.5px,rgba(255,255,255,0) 2px);background-size:120px 120px;opacity:.75;pointer-events:none;animation:snow 9s linear infinite}
+  @keyframes snow{to{transform:translateY(120px)}}
+  .tag{position:relative;z-index:2;align-self:center;margin:10px 6px 0;padding:2px 10px;border-radius:999px;background:var(--gold);color:#3b2100;font-size:11px;font-weight:900;line-height:1.6;letter-spacing:.04em;text-align:center}
+  .gift .tag{background:var(--red);color:#fff}
+  .stage .pic{position:relative;z-index:1;flex:1 1 auto;min-height:200px}
+  .stage .pic::before{content:"";position:absolute;left:10%;right:10%;bottom:1%;height:9%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 70%)}
+  .stage .pic img{position:absolute;top:0;left:0;width:100%;height:100%;max-width:none;object-fit:cover}
+  .duo figcaption{position:relative;z-index:2;text-align:center}
+  .duo figcaption b{display:block;font-size:14px;font-weight:900;line-height:1.35}
+  .duo figcaption small{display:block;margin-top:2px;font-size:11px;line-height:1.45}
+  .stage figcaption{padding:7px 6px 10px;background:rgba(7,18,40,.55)}
+  .stage figcaption small{color:#dfe8f5}
+  .gift{padding:0 8px 2px;border:2px solid #f3dcae;background:var(--cream);color:var(--ink)}
+  .gift .pic{margin-top:8px;border-radius:12px;overflow:hidden}
+  .gift .pic img{width:100%}
+  .gift figcaption{padding:8px 0}
+  .gift figcaption small{color:var(--ink2)}
+  .catch{margin:22px 0 8px;text-align:center;font-size:21px;font-weight:900;line-height:1.4;letter-spacing:.01em}
+  .catch em{font-style:normal;color:var(--gold)}
+  .lead{margin:0 6px 6px;font-size:15px;line-height:1.9}
+
+  /* Sections */
+  .sec{padding:34px 16px 0}
+  h2{margin:0 0 12px;font-size:20px;font-weight:900;line-height:1.4;letter-spacing:.02em}
+  h2 small{display:block;margin-bottom:4px;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  h2 small::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:var(--red);vertical-align:1px}
+  .sub{margin:-4px 0 14px;font-size:14.5px;line-height:1.85}
+  .sub b{color:var(--gold)}
+
+  /* Decorate together */
+  .joy{list-style:none;margin:0;padding:0}
+  .joy li{position:relative;margin:0 0 10px;padding:14px 14px 14px 46px;border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
+  .joy li::before{content:"";position:absolute;left:15px;top:17px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6cf 0%,#ffcf5a 45%,#d6951a 100%)}
+  .joy li:nth-child(2)::before{background:radial-gradient(circle at 35% 30%,#ffd9d9 0%,#ee5a60 45%,#b72c33 100%)}
+  .joy li:nth-child(3)::before{background:radial-gradient(circle at 35% 30%,#dcffe9 0%,#57c98a 45%,#1f8a55 100%)}
+  .joy h3{margin:0 0 4px;font-size:15.5px;font-weight:900;line-height:1.45}
+  .joy p{margin:0;font-size:14px;line-height:1.8;color:#e6ece6}
+  .joy p b{color:var(--gold)}
+  .until{margin:12px 0 0;padding:10px 12px;border:1px dashed rgba(255,207,90,.6);border-radius:12px;font-size:13.5px;line-height:1.7;text-align:center}
+  .until b{color:var(--gold);white-space:nowrap}
+  .first{display:flex;align-items:center;margin-top:14px;padding:14px;border:2px solid #f3dcae;border-radius:18px;background:var(--cream);color:var(--ink)}
+  .first .pic{flex:none;width:74px;margin-right:14px;border-radius:10px;overflow:hidden}
+  .first .tx{flex:1 1 0%;min-width:0}
+  .first h3{display:inline-block;margin:0 0 6px;padding:2px 10px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;font-weight:900;line-height:1.6}
+  .first p{margin:0;font-size:14px;line-height:1.75}
+  .first p b{color:#b3541a}
+  .first .fine{margin-top:6px;font-size:12px;line-height:1.7;color:var(--ink2)}
+
+  /* Ranking */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  .steps li{position:relative;counter-increment:s;margin:0 0 10px;padding:13px 14px 13px 52px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);font-size:14.5px;line-height:1.75}
+  .steps li::before{content:counter(s);position:absolute;left:12px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#3b2100;font-size:15px;font-weight:900;line-height:28px;text-align:center}
+  .steps b{color:var(--gold)}
+
+  /* Tiers */
+  .ladder{list-style:none;margin:0;padding:0}
+  .ladder li{display:flex;align-items:center;margin:0 0 8px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;background:var(--bg2)}
+  .ladder .dia{border-left-color:#63cbff}
+  .ladder .pla{border-left-color:#c8d4ea}
+  .ladder .sil{border-left-color:#aeb9c4}
+  .ladder .bro{border-left-color:#cf8750}
+  .ladder .bd{flex:none;width:54px}
+  .ladder .nm{flex:1 1 0%;min-width:0;padding:0 8px 0 10px;line-height:1.35}
+  .ladder .nm b{display:block;font-size:15.5px;font-weight:900}
+  .ladder .nm small{display:block;font-size:13px;font-weight:700;color:var(--gold)}
+  .ladder .gm{flex:none;text-align:right;line-height:1.2}
+  .ladder .gm small{display:block;font-size:10px;color:var(--muted)}
+  .ladder .gm b{display:block;font-size:24px;font-weight:900;color:#fff}
+
+  /* Rewards by tier */
+  .grp{margin-top:18px;padding:14px 10px 10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.05)}
+  .grp h3{display:flex;align-items:center;justify-content:space-between;margin:0 4px 10px;font-size:16px;font-weight:900;line-height:1.4;color:var(--gold)}
+  .who{flex:none;margin-left:8px;font-size:0;white-space:nowrap}
+  .who img{display:inline-block;width:24px;height:24px;margin-left:1px;vertical-align:middle}
+  .items{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .it{min-width:0;padding:10px 8px 12px;border-radius:14px;background:rgba(255,255,255,.07);text-align:center}
+  .it .ph{width:78%;max-width:150px;margin:0 auto 6px}
+  .it small{display:block;font-size:11px;font-weight:700;line-height:1.5;color:var(--gold)}
+  .it b{display:block;font-size:13.5px;font-weight:700;line-height:1.45}
+  .it .more{display:block;margin-top:2px;font-size:12px;line-height:1.6;color:var(--muted)}
+  .it.wide{grid-column:1/-1}
+  .it.row{display:flex;align-items:center;padding:8px 14px 8px 8px;text-align:left}
+  .it.row .ph{flex:none;width:88px;margin:0 12px 0 0}
+  .it.row .tx{flex:1 1 0%;min-width:0}
+  .it.gems{padding:10px 12px}
+  .it.txt{display:flex;flex-direction:column;justify-content:center;background-image:radial-gradient(circle at 18px 16px,rgba(255,255,255,.7) 1.5px,rgba(255,255,255,0) 2px),radial-gradient(circle at 52px 44px,rgba(255,255,255,.5) 1px,rgba(255,255,255,0) 1.5px);background-size:64px 64px}
+  .land{position:relative;height:0;margin:0 0 8px;border-radius:10px;overflow:hidden}
+  .land img{position:absolute;top:0;left:0;width:100%;height:100%;max-width:none;object-fit:cover}
+  .land.sky{padding-top:56.25%}
+  .land.sky img{object-position:50% 15%}
+  .land.plz{padding-top:46%;background:linear-gradient(180deg,#1f4a43,#173a34)}
+  .it.stp{background:var(--cream);color:var(--ink)}
+  .it.stp .more{color:var(--ink2)}
+  .stamps{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-width:290px;margin:0 auto 8px}
+  .stamps img{width:100%}
+  .shot{width:78%;max-width:300px;margin:0 auto 10px;border:2px solid rgba(255,255,255,.3);border-radius:14px;overflow:hidden}
+  .shot img{width:100%}
+
+  /* Schedule and conditions */
+  .memo{padding:16px 16px 14px;border-radius:18px;background:var(--cream);color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{position:relative;padding:0 0 12px 24px}
+  .tl li::before{content:"";position:absolute;left:0;top:6px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+  .tl li::after{content:"";position:absolute;left:5px;top:20px;bottom:-4px;width:2px;background:#e7cf9c}
+  .tl li:last-child::after{display:none}
+  .tl b{display:block;font-size:15px;font-weight:900;line-height:1.6;color:#8a4a12}
+  .tl span{display:block;font-size:13.5px;line-height:1.7}
+  .tz{margin:0 0 12px;padding-bottom:12px;border-bottom:1px dashed #dcc594;font-size:11.5px;line-height:1.7;color:var(--ink2)}
+  .rules{margin:0;padding:0 0 0 1.2em;font-size:13.5px;line-height:1.8}
+  .rules li{margin-bottom:8px}
+  .rules li:last-child{margin-bottom:0}
+
+  .foot{margin-top:36px;padding:0 20px 40px;text-align:center;font-size:13.5px;line-height:1.8;color:var(--muted)}
+  .foot .lights{margin:0 -20px 24px}
+  .foot b{display:block;margin-bottom:8px;color:#fff;font-size:18px;font-weight:900;line-height:1.5}
+
+  /* Narrow screens */
+  @media (max-width:359px){
+    .when{font-size:14.5px}
+    .show{padding-left:12px;padding-right:12px}
+    .show .lights{margin-left:-12px;margin-right:-12px}
+    .duo{gap:8px}
+    .duo figcaption b{font-size:12.5px}
+    .gift{padding-left:6px;padding-right:6px}
+    .catch{font-size:19px}
+    .sec{padding-left:14px;padding-right:14px}
+    h2{font-size:19px}
+    .first .pic{width:64px;margin-right:12px}
+    .ladder .bd{width:46px}
+    .ladder .gm b{font-size:22px}
+    .it b{font-size:12.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .stage::before{animation:none}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <div class="kv"><img src="../../../../event/circle_christmas/notice/assets/kv-en.webp" alt="Circle Event Christmas Ranking"></div>
-  <div class="ribbon">Event: Dec 7 (Mon) 4:00 to Dec 21 (Mon) 4:00 JST</div>
+  <h1 class="kv"><img src="../../../../event/circle_christmas/notice/assets/kv-en.webp" alt="Circle Event Christmas Ranking" width="900" height="600"></h1>
+  <p class="when"><span class="k">Event</span><span>Dec 7 (Mon) 4:00</span> to <span>Dec 21 (Mon) 4:00 JST</span></p>
 
-  <p class="lead">A Christmas event where your circle earns BP together and competes with every other circle.<br>Rankings are based on the <b>total</b> BP members earn while in their circle. Provisional rankings update <b>every minute</b>.</p>
+  <div class="show">
+    <div class="lights"></div>
+    <div class="duo">
+      <figure class="stage">
+        <span class="tag">Circle plaza</span>
+        <div class="pic"><img src="../../../../event/circle_christmas/notice/assets/tree.webp" alt="Christmas tree with presents" width="300" height="300"></div>
+        <figcaption><b>Plaza tree</b><small>More BP, more festive</small></figcaption>
+      </figure>
+      <figure class="gift">
+        <span class="tag">First present</span>
+        <div class="pic"><img src="../../../../event/circle_christmas/notice/assets/tower.webp" alt="Mini Mochibear Tower" width="422" height="880"></div>
+        <figcaption><b><span class="nb">Mini Mochibear</span> <span class="nb">Tower</span></b><small>Yours when you open your first present</small></figcaption>
+      </figure>
+    </div>
+    <p class="catch">The more BP your circle earns, <em><span class="nb">the more festive</span> <span class="nb">the tree.</span></em></p>
+    <p class="lead">A Christmas event where your circle earns BP together and competes with every other circle.</p>
+  </div>
 
   <section class="sec">
-    <h2>How to play</h2>
-    <div class="card">
-      <ol>
-        <li>Join a circle and earn BP by studying as usual</li>
-        <li>BP counts toward the circle you belong to when you earn it, until <b>Dec 21 at 0:00 JST</b> (midnight at the start of Dec 21)</li>
-        <li>Your circle's rank at the BP cutoff determines its <b>tier</b> and rewards</li>
+    <h2><small>Decorate together</small>The plaza tree and daily presents</h2>
+    <ul class="joy">
+      <li>
+        <h3>More BP, more festive</h3>
+        <p>The more BP your circle earns, the more festive its plaza tree becomes.</p>
+      </li>
+      <li>
+        <h3>One present a day</h3>
+        <p>Each player can open one <b>present</b> a day. Presents can be opened again each morning at 4:00 JST.</p>
+      </li>
+      <li>
+        <h3>Each one brings the next reward</h3>
+        <p>Each time you open a present, you get the next reward in your sequence. Rewards include Motivate Gems, gem shards, customization items, and ornaments.</p>
+      </li>
+    </ul>
+    <p class="until">The event tree and presents are available until <b>Dec 21 at 4:00 JST</b>.</p>
+    <div class="first">
+      <div class="pic"><img src="../../../../event/circle_christmas/notice/assets/tower.webp" alt="" width="422" height="880" loading="lazy" decoding="async"></div>
+      <div class="tx">
+        <h3>Your first present</h3>
+        <p>Open your first present in your circle’s plaza during the event to get <b>Mini Mochibear Tower</b>.</p>
+        <p class="fine">Once per player, regardless of BP or rank. It will not be awarded after the event if you did not open a present.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2><small>Ranking</small>How to play</h2>
+    <p class="sub">Rankings are based on the <b>total</b> BP members earn while in their circle. Provisional rankings update <b>every minute</b>.</p>
+    <ol class="steps">
+      <li>Join a circle and earn BP by studying as usual</li>
+      <li>BP counts toward the circle you belong to when you earn it, until <b>Dec 21 at 0:00 JST</b> (midnight at the start of Dec 21)</li>
+      <li>Your circle's rank at the BP cutoff determines its <b>tier</b> and rewards</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2><small>Rewards</small>Tiers and rewards</h2>
+    <ul class="ladder">
+      <li class="dia"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Diamond</b><small>Top 1%</small></span><span class="gm"><small>Motivate Gems</small><b>30</b></span></li>
+      <li class="pla"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Platinum</b><small>Top 10%</small></span><span class="gm"><small>Motivate Gems</small><b>20</b></span></li>
+      <li class="gol"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Gold</b><small>Top 30%</small></span><span class="gm"><small>Motivate Gems</small><b>12</b></span></li>
+      <li class="sil"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Silver</b><small>Top 50%</small></span><span class="gm"><small>Motivate Gems</small><b>6</b></span></li>
+      <li class="bro"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Bronze</b><small>Top 80%</small></span><span class="gm"><small>Motivate Gems</small><b>3</b></span></li>
+    </ul>
+
+    <div class="grp">
+      <h3><span>Every tier</span><span class="who"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it wide gems"><b>Motivate Gems</b><span class="more">Amount by tier, as shown above</span></div>
+        <div class="it"><div class="ph"><img src="../../../../event/circle_christmas/notice/assets/tree.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><small>Ornament</small><b>Christmas Tree</b></div>
+        <div class="it"><div class="ph"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><b><span class="nb">Circle badge</span> <span class="nb">for your tier</span></b></div>
+        <div class="it wide"><div class="land sky"><img src="../../../../event/circle_christmas/notice/assets/bg.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div><small>Background</small><b>Christmas Night in the Park</b></div>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3><span>Silver and above</span><span class="who"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it wide row"><div class="ph"><img src="../../../../event/circle_christmas/notice/assets/snowglobe.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><div class="tx"><b>Snow Globe</b></div></div>
+        <div class="it wide stp">
+          <div class="stamps">
+            <img src="../../../../event/circle_christmas/notice/assets/stamp1.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/stamp2.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/stamp3.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/stamp4.webp" alt="" width="200" height="173" loading="lazy" decoding="async">
+          </div>
+          <b>4 Christmas stamps</b><span class="more">Available only to players who earn them as tier rewards</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3><span>Gold and above</span><span class="who"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it"><div class="ph"><img src="../../../../event/circle_christmas/notice/assets/crown.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><b>Holly Crown</b></div>
+        <div class="it txt"><small>Background</small><b>Snowy Christmas Night Park</b></div>
+        <div class="it wide"><div class="land plz"><img src="../../../../event/circle_christmas/notice/assets/plaza.webp" alt="" width="900" height="715" loading="lazy" decoding="async"></div><b>Plaza decorations</b></div>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3><span>Platinum and above</span><span class="who"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it wide"><div class="shot"><img src="../../../../event/circle_christmas/notice/assets/cover.webp" alt="" width="600" height="872" loading="lazy" decoding="async"></div><b>Circle top cover</b><span class="more">Your whole circle top gets Christmas decorations</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2><small>Conditions</small>Schedule and reward conditions</h2>
+    <div class="memo">
+      <ol class="tl">
+        <li><b>Dec 7 (Mon) 4:00</b><span>Event starts</span></li>
+        <li><b>Dec 21 (Mon) 0:00</b><span>BP cutoff (midnight at the start of Dec 21). Your circle's rank at this time determines its tier</span></li>
+        <li><b>Dec 21 (Mon) around 0:05</b><span>Rewards are granted automatically</span></li>
+        <li><b>Dec 21 (Mon) 4:00</b><span>Event ends. The event tree and presents are available until this time</span></li>
       </ol>
-      <p class="note">* Everyone in the circle at the BP cutoff gets the tier rewards, regardless of individual BP. Rewards are granted automatically around 0:05 JST on Dec 21 and shown when you open Home.</p>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2>Tiers and rewards</h2>
-    <div class="tiers">
-      <div><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt=""><b>Diamond</b><small>Top 1%</small></div>
-      <div><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt=""><b>Platinum</b><small>Top 10%</small></div>
-      <div><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt=""><b>Gold</b><small>Top 30%</small></div>
-      <div><img src="../../../../event/circle_christmas/notice/assets/badge-silver.webp" alt=""><b>Silver</b><small>Top 50%</small></div>
-      <div><img src="../../../../event/circle_christmas/notice/assets/badge-bronze.webp" alt=""><b>Bronze</b><small>Top 80%</small></div>
-    </div>
-
-    <div class="reward">
-      <h3>Every tier</h3>
-      <div class="gems">
-        <div><b>30</b><small>Diamond</small></div>
-        <div><b>20</b><small>Platinum</small></div>
-        <div><b>12</b><small>Gold</small></div>
-        <div><b>6</b><small>Silver</small></div>
-        <div><b>3</b><small>Bronze</small></div>
-      </div>
-      <p class="note" style="margin:0 0 8px">↑ Motivate Gems</p>
-      <div class="items">
-        <div><img src="../../../../event/circle_christmas/notice/assets/tree.webp" alt=""><b>Ornament<br>Christmas Tree</b></div>
-        <div><img class="wide" src="../../../../event/circle_christmas/notice/assets/bg.webp" alt=""><b>Background<br>Christmas Night in the Park</b></div>
-        <div><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt=""><b>Circle badge<br>for your tier</b></div>
-      </div>
-    </div>
-
-    <div class="reward">
-      <h3>Silver and above</h3>
-      <div class="items">
-        <div><img src="../../../../event/circle_christmas/notice/assets/snowglobe.webp" alt=""><b>Snow Globe</b></div>
-      </div>
-      <div class="stamps">
-        <img src="../../../../event/circle_christmas/notice/assets/stamp1.webp" alt=""><img src="../../../../event/circle_christmas/notice/assets/stamp2.webp" alt=""><img src="../../../../event/circle_christmas/notice/assets/stamp3.webp" alt=""><img src="../../../../event/circle_christmas/notice/assets/stamp4.webp" alt="">
-      </div>
-      <p class="note" style="margin-top:4px">4 Christmas stamps, available only to players who earn them as tier rewards</p>
-    </div>
-
-    <div class="reward">
-      <h3>Gold and above</h3>
-      <div class="items">
-        <div><img src="../../../../event/circle_christmas/notice/assets/crown.webp" alt=""><b>Holly<br>Crown</b></div>
-        <div><img class="wide" src="../../../../event/circle_christmas/notice/assets/plaza.webp" alt=""><b>Plaza decorations</b></div>
-        <div><b style="margin-top:0">Background<br>Snowy Christmas Night Park</b></div>
-      </div>
-    </div>
-
-    <div class="reward">
-      <h3>Platinum and above</h3>
-      <div class="items">
-        <div style="grid-column:span 3"><img class="wide" src="../../../../event/circle_christmas/notice/assets/cover.webp" alt="" style="aspect-ratio:auto"><b>Circle top cover<br><small style="font-weight:400;color:var(--muted)">Your whole circle top gets Christmas decorations</small></b></div>
-      </div>
-    </div>
-    <p class="note">* Tier boundaries are based on your position among all ranked circles at the BP cutoff.<br>* Circle decorations are applied automatically the first time they are awarded. Leaders and co-leaders can then change them in decoration settings.</p>
-  </section>
-
-  <section class="sec">
-    <h2>The plaza tree and daily presents</h2>
-    <div class="card">
-      <ul>
-        <li>The more BP your circle earns, the more festive its plaza tree becomes. The event tree and presents are available until <b>Dec 21 at 4:00 JST</b>.</li>
-        <li>Each player can open one <b>present</b> a day. Presents can be opened again each morning at 4:00 JST.</li>
-        <li>Each time you open a present, you get the next reward in your sequence. Rewards include Motivate Gems, gem shards, customization items, and ornaments.</li>
+      <p class="tz">All times are in JST.</p>
+      <ul class="rules">
+        <li>Everyone in the circle at the BP cutoff gets the tier rewards, regardless of individual BP.</li>
+        <li>Rewards are granted automatically around 0:05 JST on Dec 21 and shown when you open Home.</li>
+        <li>Tier boundaries are based on your position among all ranked circles at the BP cutoff.</li>
+        <li>Circle decorations are applied automatically the first time they are awarded. Leaders and co-leaders can then change them in decoration settings.</li>
       </ul>
     </div>
   </section>
 
-  <section class="sec">
-    <h2>Your first present</h2>
-    <div class="card tower">
-      <img src="../../../../event/circle_christmas/notice/assets/tower.webp" alt="">
-      <p>Open your first present in your circle’s plaza during the event to get <b style="color:var(--gold)">Mini Mochibear Tower</b>.<br><small style="color:var(--muted);font-size:12px">Once per player, regardless of BP or rank. It will not be awarded after the event if you did not open a present.</small></p>
-    </div>
-  </section>
-
-  <div class="foot"><b>Decorate the tree with your circle!</b>Not in a circle yet? Find one and join in.</div>
+  <div class="foot"><div class="lights"></div><b>Decorate the tree with your circle!</b>Not in a circle yet? Find one and join in.</div>
 
 </div>
 </body>
