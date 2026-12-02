@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【モチタン】サークル対抗イベント「クリスマスランキング」｜モチタウン</title>
+<meta property="og:title" content="サークル対抗イベント「クリスマスランキング」">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0c231f;--bg2:#14362e;--fg:#f6f2e7;--muted:#b9cabf;--gold:#ffcf5a;--red:#d9444b;--cream:#fff6e6;--ink:#3b2b16;--ink2:#7a6648;--line:rgba(255,255,255,.14)}
+  *{box-sizing:border-box}html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  img{max-width:100%;height:auto;display:block}
+  body{background:var(--bg);color:var(--fg);font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;-webkit-font-smoothing:antialiased;word-break:break-word;line-height:1.75}
+  .wrap{width:100%;max-width:430px;margin:0 auto;background:var(--bg);overflow:hidden}
+  .nb{display:inline-block}
+
+  /* KV と開催期間 */
+  .kv{margin:0}
+  .kv img{width:100%}
+  .when{margin:0;padding:9px 10px 10px;background:var(--red);color:#fff;text-align:center;font-size:16px;font-weight:900;line-height:1.5;letter-spacing:.02em}
+  .when span{display:inline-block;white-space:nowrap}
+  .when .k{margin-right:6px;padding:1px 9px;border-radius:999px;background:#fff;color:var(--red);font-size:11px;letter-spacing:.08em;vertical-align:2px}
+  .when small{font-size:11px;font-weight:700}
+
+  /* 電飾の帯 */
+  .lights{height:16px;background-image:radial-gradient(circle at 12px 8px,#ffcf5a 3px,rgba(255,207,90,0) 4.5px),radial-gradient(circle at 36px 10px,#ef5a5f 3px,rgba(239,90,95,0) 4.5px),radial-gradient(circle at 60px 8px,#8fe0ae 3px,rgba(143,224,174,0) 4.5px),linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,.28));background-size:72px 16px,72px 16px,72px 16px,100% 1px;background-position:0 0,0 0,0 0,0 4px;background-repeat:repeat-x,repeat-x,repeat-x,no-repeat}
+
+  /* 冒頭：広場のツリーと初回のプレゼント */
+  .show{padding:0 14px 8px;background:linear-gradient(180deg,#0b1a3a 0%,#0c2133 55%,#0c231f 100%)}
+  .show .lights{margin:0 -14px 14px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .stage,.gift{position:relative;display:flex;flex-direction:column;min-width:0;margin:0;border-radius:18px;overflow:hidden}
+  .stage{border:1px solid rgba(255,255,255,.2);background-color:#12265a;background-image:radial-gradient(ellipse at 50% 80%,rgba(255,207,90,.38) 0%,rgba(255,207,90,0) 60%),linear-gradient(180deg,#16306b 0%,#0f2150 60%,#17403f 100%)}
+  .stage::before{content:"";position:absolute;left:0;right:0;top:-120px;bottom:0;background-image:radial-gradient(circle at 20px 30px,#fff 1.5px,rgba(255,255,255,0) 2px),radial-gradient(circle at 80px 10px,rgba(255,255,255,.8) 1px,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 60px 70px,#fff 1px,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 105px 95px,rgba(255,255,255,.7) 1.5px,rgba(255,255,255,0) 2px);background-size:120px 120px;opacity:.75;pointer-events:none;animation:snow 9s linear infinite}
+  @keyframes snow{to{transform:translateY(120px)}}
+  .tag{position:relative;z-index:2;align-self:center;margin:10px 6px 0;padding:2px 10px;border-radius:999px;background:var(--gold);color:#3b2100;font-size:11px;font-weight:900;line-height:1.6;letter-spacing:.04em;text-align:center}
+  .gift .tag{background:var(--red);color:#fff}
+  .stage .pic{position:relative;z-index:1;flex:1 1 auto;min-height:200px}
+  .stage .pic::before{content:"";position:absolute;left:10%;right:10%;bottom:1%;height:9%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 70%)}
+  .stage .pic img{position:absolute;top:0;left:0;width:100%;height:100%;max-width:none;object-fit:cover}
+  .duo figcaption{position:relative;z-index:2;text-align:center}
+  .duo figcaption b{display:block;font-size:14px;font-weight:900;line-height:1.35}
+  .duo figcaption small{display:block;margin-top:2px;font-size:11px;line-height:1.45}
+  .stage figcaption{padding:7px 6px 10px;background:rgba(7,18,40,.55)}
+  .stage figcaption small{color:#dfe8f5}
+  .gift{padding:0 8px 2px;border:2px solid #f3dcae;background:var(--cream);color:var(--ink)}
+  .gift .pic{margin-top:8px;border-radius:12px;overflow:hidden}
+  .gift .pic img{width:100%}
+  .gift figcaption{padding:8px 0}
+  .gift figcaption small{color:var(--ink2)}
+  .catch{margin:22px 0 8px;text-align:center;font-size:24px;font-weight:900;line-height:1.4;letter-spacing:.02em}
+  .catch em{font-style:normal;color:var(--gold)}
+  .lead{margin:0 6px 6px;font-size:15px;line-height:1.9}
+
+  /* セクション共通 */
+  .sec{padding:34px 16px 0}
+  h2{margin:0 0 12px;font-size:20px;font-weight:900;line-height:1.4;letter-spacing:.02em}
+  h2 small{display:block;margin-bottom:4px;font-size:11px;font-weight:900;letter-spacing:.16em;color:var(--gold)}
+  h2 small::before{content:"";display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:50%;background:var(--red);vertical-align:1px}
+  .sub{margin:-4px 0 14px;font-size:14.5px;line-height:1.85}
+  .sub b{color:var(--gold)}
+
+  /* みんなで飾る */
+  .joy{list-style:none;margin:0;padding:0}
+  .joy li{position:relative;margin:0 0 10px;padding:14px 14px 14px 46px;border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
+  .joy li::before{content:"";position:absolute;left:15px;top:17px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6cf 0%,#ffcf5a 45%,#d6951a 100%)}
+  .joy li:nth-child(2)::before{background:radial-gradient(circle at 35% 30%,#ffd9d9 0%,#ee5a60 45%,#b72c33 100%)}
+  .joy li:nth-child(3)::before{background:radial-gradient(circle at 35% 30%,#dcffe9 0%,#57c98a 45%,#1f8a55 100%)}
+  .joy h3{margin:0 0 4px;font-size:15.5px;font-weight:900;line-height:1.45}
+  .joy p{margin:0;font-size:14px;line-height:1.8;color:#e6ece6}
+  .joy p b{color:var(--gold)}
+  .until{margin:12px 0 0;padding:10px 12px;border:1px dashed rgba(255,207,90,.6);border-radius:12px;font-size:13.5px;line-height:1.7;text-align:center}
+  .until b{color:var(--gold);white-space:nowrap}
+  .first{display:flex;align-items:center;margin-top:14px;padding:14px;border:2px solid #f3dcae;border-radius:18px;background:var(--cream);color:var(--ink)}
+  .first .pic{flex:none;width:74px;margin-right:14px;border-radius:10px;overflow:hidden}
+  .first .tx{flex:1 1 0%;min-width:0}
+  .first h3{display:inline-block;margin:0 0 6px;padding:2px 10px;border-radius:999px;background:var(--red);color:#fff;font-size:12px;font-weight:900;line-height:1.6}
+  .first p{margin:0;font-size:14px;line-height:1.75}
+  .first p b{color:#b3541a}
+  .first .fine{margin-top:6px;font-size:12px;line-height:1.7;color:var(--ink2)}
+
+  /* ランキング */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  .steps li{position:relative;counter-increment:s;margin:0 0 10px;padding:13px 14px 13px 52px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);font-size:14.5px;line-height:1.75}
+  .steps li::before{content:counter(s);position:absolute;left:12px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#3b2100;font-size:15px;font-weight:900;line-height:28px;text-align:center}
+  .steps b{color:var(--gold)}
+
+  /* 段 */
+  .ladder{list-style:none;margin:0;padding:0}
+  .ladder li{display:flex;align-items:center;margin:0 0 8px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;background:var(--bg2)}
+  .ladder .dia{border-left-color:#63cbff}
+  .ladder .pla{border-left-color:#c8d4ea}
+  .ladder .sil{border-left-color:#aeb9c4}
+  .ladder .bro{border-left-color:#cf8750}
+  .ladder .bd{flex:none;width:54px}
+  .ladder .nm{flex:1 1 0%;min-width:0;padding:0 8px 0 10px;line-height:1.35}
+  .ladder .nm b{display:block;font-size:15.5px;font-weight:900}
+  .ladder .nm small{display:block;font-size:13px;font-weight:700;color:var(--gold)}
+  .ladder .gm{flex:none;text-align:right;line-height:1.2}
+  .ladder .gm small{display:block;font-size:10px;color:var(--muted)}
+  .ladder .gm b{display:block;font-size:24px;font-weight:900;color:#fff}
+
+  /* 段ごとの報酬 */
+  .grp{margin-top:18px;padding:14px 10px 10px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.05)}
+  .grp h3{display:flex;align-items:center;justify-content:space-between;margin:0 4px 10px;font-size:16px;font-weight:900;line-height:1.4;color:var(--gold)}
+  .who{flex:none;margin-left:8px;font-size:0;white-space:nowrap}
+  .who img{display:inline-block;width:24px;height:24px;margin-left:1px;vertical-align:middle}
+  .items{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .it{min-width:0;padding:10px 8px 12px;border-radius:14px;background:rgba(255,255,255,.07);text-align:center}
+  .it .ph{width:78%;max-width:150px;margin:0 auto 6px}
+  .it small{display:block;font-size:11px;font-weight:700;line-height:1.5;color:var(--gold)}
+  .it b{display:block;font-size:13.5px;font-weight:700;line-height:1.45}
+  .it .more{display:block;margin-top:2px;font-size:12px;line-height:1.6;color:var(--muted)}
+  .it.wide{grid-column:1/-1}
+  .it.row{display:flex;align-items:center;padding:8px 14px 8px 8px;text-align:left}
+  .it.row .ph{flex:none;width:88px;margin:0 12px 0 0}
+  .it.row .tx{flex:1 1 0%;min-width:0}
+  .it.gems{padding:10px 12px}
+  .it.txt{display:flex;flex-direction:column;justify-content:center;background-image:radial-gradient(circle at 18px 16px,rgba(255,255,255,.7) 1.5px,rgba(255,255,255,0) 2px),radial-gradient(circle at 52px 44px,rgba(255,255,255,.5) 1px,rgba(255,255,255,0) 1.5px);background-size:64px 64px}
+  .land{position:relative;height:0;margin:0 0 8px;border-radius:10px;overflow:hidden}
+  .land img{position:absolute;top:0;left:0;width:100%;height:100%;max-width:none;object-fit:cover}
+  .land.sky{padding-top:56.25%}
+  .land.sky img{object-position:50% 15%}
+  .land.plz{padding-top:46%;background:linear-gradient(180deg,#1f4a43,#173a34)}
+  .it.stp{background:var(--cream);color:var(--ink)}
+  .it.stp .more{color:var(--ink2)}
+  .stamps{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-width:290px;margin:0 auto 8px}
+  .stamps img{width:100%}
+  .shot{width:78%;max-width:300px;margin:0 auto 10px;border:2px solid rgba(255,255,255,.3);border-radius:14px;overflow:hidden}
+  .shot img{width:100%}
+
+  /* 日程と条件 */
+  .memo{padding:16px 16px 14px;border-radius:18px;background:var(--cream);color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{position:relative;padding:0 0 12px 24px}
+  .tl li::before{content:"";position:absolute;left:0;top:6px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+  .tl li::after{content:"";position:absolute;left:5px;top:20px;bottom:-4px;width:2px;background:#e7cf9c}
+  .tl li:last-child::after{display:none}
+  .tl b{display:block;font-size:15px;font-weight:900;line-height:1.6;color:#8a4a12}
+  .tl span{display:block;font-size:13.5px;line-height:1.7}
+  .tz{margin:0 0 12px;padding-bottom:12px;border-bottom:1px dashed #dcc594;font-size:11.5px;line-height:1.7;color:var(--ink2)}
+  .rules{margin:0;padding:0 0 0 1.2em;font-size:13.5px;line-height:1.8}
+  .rules li{margin-bottom:8px}
+  .rules li:last-child{margin-bottom:0}
+
+  .foot{margin-top:36px;padding:0 20px 40px;text-align:center;font-size:13.5px;line-height:1.8;color:var(--muted)}
+  .foot .lights{margin:0 -20px 24px}
+  .foot b{display:block;margin-bottom:8px;color:#fff;font-size:18px;font-weight:900;line-height:1.5}
+
+  /* 幅の狭い端末 */
+  @media (max-width:359px){
+    .when{font-size:14.5px}
+    .show{padding-left:12px;padding-right:12px}
+    .show .lights{margin-left:-12px;margin-right:-12px}
+    .duo{gap:8px}
+    .duo figcaption b{font-size:12.5px}
+    .gift{padding-left:6px;padding-right:6px}
+    .catch{font-size:22px}
+    .sec{padding-left:14px;padding-right:14px}
+    h2{font-size:19px}
+    .first .pic{width:64px;margin-right:12px}
+    .ladder .bd{width:46px}
+    .ladder .gm b{font-size:22px}
+    .it b{font-size:12.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .stage::before{animation:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1 class="kv"><img src="assets/kv.webp" alt="サークル対抗イベント クリスマスランキング" width="900" height="600"></h1>
+  <p class="when"><span class="k">開催</span><span>12/7（月）4:00</span> ～ <span>12/21（月）4:00<small>（日本時間）</small></span></p>
+
+  <div class="show">
+    <div class="lights"></div>
+    <div class="duo">
+      <figure class="stage">
+        <span class="tag">サークルの広場</span>
+        <div class="pic"><img src="assets/tree.webp" alt="プレゼントが並んだクリスマスツリー" width="300" height="300"></div>
+        <figcaption><b>広場のツリー</b><small>BP が増えるほど、にぎやかに</small></figcaption>
+      </figure>
+      <figure class="gift">
+        <span class="tag">初回のプレゼント</span>
+        <div class="pic"><img src="assets/tower.webp" alt="ミニモチベアタワー" width="422" height="880"></div>
+        <figcaption><b><span class="nb">ミニモチベア</span><span class="nb">タワー</span></b><small>プレゼントを初めてあけると、もらえる</small></figcaption>
+      </figure>
+    </div>
+    <p class="catch">みんなの BP で、<br><em>ツリーがにぎやかに。</em></p>
+    <p class="lead">サークルのみんなで BP を集めて、全サークルで順位を競うクリスマスのイベントです。</p>
+  </div>
+
+  <section class="sec">
+    <h2><small>みんなで飾る</small><span class="nb">広場のツリーと、</span><span class="nb">毎日のプレゼント</span></h2>
+    <ul class="joy">
+      <li>
+        <h3>みんなの BP で、にぎやかに</h3>
+        <p>イベント中、サークルの広場にクリスマスツリーが立ちます。サークルの BP が増えるほど、ツリーがにぎやかになります。</p>
+      </li>
+      <li>
+        <h3>プレゼントは 1人 1日 1回</h3>
+        <p>ツリーの下の<b>プレゼント</b>は、1人1日1回あけられます。毎朝4:00（日本時間）に、またあけられるようになります。</p>
+      </li>
+      <li>
+        <h3>あけるたびに、次の中身</h3>
+        <p>プレゼントはあけた回数に応じて次の中身が出ます。モチベイト原石や原石のかけら、着せ替えアイテム、置物などが入っています。</p>
+      </li>
+    </ul>
+    <p class="until">イベントのツリーとプレゼントは <b>12/21（月）4:00</b> までです。</p>
+    <div class="first">
+      <div class="pic"><img src="assets/tower.webp" alt="" width="422" height="880" loading="lazy" decoding="async"></div>
+      <div class="tx">
+        <h3>初回のプレゼント</h3>
+        <p>期間中に所属サークルの広場でプレゼントを初めてあけると、キャラクター<b>「ミニモチベアタワー」</b>がもらえます。</p>
+        <p class="fine">BPや順位に関係なく、1人1回。期間中にあけなかった場合、終了後の配布はありません。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2><small>ランキング</small>あそびかた</h2>
+    <p class="sub">所属中にためた BP の<b>合計</b>で順位が決まります。暫定順位は<b>1分ごと</b>に更新されます。</p>
+    <ol class="steps">
+      <li>サークルに入って、いつもどおり学習して BP をためる</li>
+      <li>所属中にためた BP は、そのとき所属している<b>サークルの得点</b>になります。集計は <b>12/21（月）0:00</b> までです</li>
+      <li>12/21（月）0:00 時点の順位で<b>段</b>が決まり、段に応じた報酬が届きます</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2><small>報酬</small>段と報酬</h2>
+    <ul class="ladder">
+      <li class="dia"><span class="bd"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ダイヤモンド</b><small>上位 1%</small></span><span class="gm"><small>モチベイト原石</small><b>30</b></span></li>
+      <li class="pla"><span class="bd"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>プラチナ</b><small>上位 10%</small></span><span class="gm"><small>モチベイト原石</small><b>20</b></span></li>
+      <li class="gol"><span class="bd"><img src="assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ゴールド</b><small>上位 30%</small></span><span class="gm"><small>モチベイト原石</small><b>12</b></span></li>
+      <li class="sil"><span class="bd"><img src="assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>シルバー</b><small>上位 50%</small></span><span class="gm"><small>モチベイト原石</small><b>6</b></span></li>
+      <li class="bro"><span class="bd"><img src="assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ブロンズ</b><small>上位 80%</small></span><span class="gm"><small>モチベイト原石</small><b>3</b></span></li>
+    </ul>
+
+    <div class="grp">
+      <h3><span>すべての段で</span><span class="who"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it wide gems"><b>モチベイト原石</b><span class="more">数は段ごとに、上の表のとおり</span></div>
+        <div class="it"><div class="ph"><img src="assets/tree.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><small>置物</small><b>クリスマスツリー</b></div>
+        <div class="it"><div class="ph"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><b><span class="nb">その段の</span><span class="nb">サークルのバッジ</span></b></div>
+        <div class="it wide"><div class="land sky"><img src="assets/bg.webp" alt="" width="600" height="450" loading="lazy" decoding="async"></div><small>背景</small><b>クリスマスの夜の公園</b></div>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3><span>シルバー以上</span><span class="who"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it wide row"><div class="ph"><img src="assets/snowglobe.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><div class="tx"><b>小さな森のスノードーム</b></div></div>
+        <div class="it wide stp">
+          <div class="stamps">
+            <img src="assets/stamp1.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp2.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp3.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp4.webp" alt="" width="200" height="173" loading="lazy" decoding="async">
+          </div>
+          <b>クリスマスのスタンプ 4 種</b><span class="more">段の報酬でもらった人だけ使えます</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3><span>ゴールド以上</span><span class="who"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it"><div class="ph"><img src="assets/crown.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><b><span class="nb">ヒイラギの</span><span class="nb">かんむり</span></b></div>
+        <div class="it txt"><small>背景</small><b><span class="nb">雪の降る</span><span class="nb">クリスマスの</span><span class="nb">夜の公園</span></b></div>
+        <div class="it wide"><div class="land plz"><img src="assets/plaza.webp" alt="" width="900" height="715" loading="lazy" decoding="async"></div><b>広場の飾り</b></div>
+      </div>
+    </div>
+
+    <div class="grp">
+      <h3><span>プラチナ以上</span><span class="who"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span></h3>
+      <div class="items">
+        <div class="it wide"><div class="shot"><img src="assets/cover.webp" alt="" width="600" height="872" loading="lazy" decoding="async"></div><b>サークルトップ全体のカバー</b><span class="more">サークルトップ全体がクリスマスの飾りに</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2><small>条件</small><span class="nb">日程と、</span><span class="nb">報酬の条件</span></h2>
+    <div class="memo">
+      <ol class="tl">
+        <li><b>12/7（月）4:00</b><span>イベント開始</span></li>
+        <li><b>12/21（月）0:00</b><span>BP の集計はここまで。この時点の順位で段が決まります</span></li>
+        <li><b>12/21（月）0:05 ごろ</b><span>報酬を自動で付与</span></li>
+        <li><b>12/21（月）4:00</b><span>イベント終了。イベントのツリーとプレゼントもここまで</span></li>
+      </ol>
+      <p class="tz">時刻はすべて日本時間です。</p>
+      <ul class="rules">
+        <li>段の報酬は、12/21（月）0:00 にそのサークルに所属している人全員が対象です。個人の BP に条件はありません。</li>
+        <li>報酬は 12/21（月）0:05 ごろに自動で付与され、ホームを開くと確認できます。</li>
+        <li>段の境目は、12/21（月）0:00 に順位がついた全サークルの中での位置で決まります。</li>
+        <li>サークルの報酬の飾りは受け取り時に一度だけ自動で付きます。その後はリーダー・副リーダーが「飾りを設定する」から付け外しできます。</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="foot"><div class="lights"></div><b>サークルのみんなで、ツリーを飾ろう。</b>サークルに入っていない人は、サークルを探して参加してみてください。</div>
+
+</div>
+</body>
+</html>
