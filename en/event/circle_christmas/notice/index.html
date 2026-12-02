@@ -21,8 +21,7 @@
   .nb{display:inline-block}
 
   /* Key visual and event period */
-  .kv{margin:0}
-  .kv img{width:100%}
+  .kv{margin:0;overflow:hidden;border-radius:12px;background:#f4d4b9;color:#4a3024;text-align:center}.kv-title{display:block;padding:clamp(13px,3vw,24px) 8px 5px;font-size:clamp(23px,6.5vw,43px);font-weight:800;line-height:1.15}.kv-title small{display:block;font-size:clamp(11px,3vw,15px);font-weight:700;margin-bottom:5px}.kv img{width:100%;display:block}
   .when{margin:0;padding:9px 10px 10px;background:var(--red);color:#fff;text-align:center;font-size:16px;font-weight:900;line-height:1.5;letter-spacing:.02em}
   .when span{display:inline-block;white-space:nowrap}
   .when .k{margin-right:6px;padding:1px 9px;border-radius:999px;background:#fff;color:var(--red);font-size:11px;letter-spacing:.08em;vertical-align:2px}
@@ -194,8 +193,8 @@
 <body>
 <div class="wrap">
 
-  <h1 class="kv"><img src="../../../../event/circle_christmas/notice/assets/kv-en.webp" alt="Circle Event Christmas Ranking" width="900" height="600"></h1>
-  <p class="when"><span class="k">Event</span><span>Dec 7 (Mon) 4:00</span> to <span>Dec 21 (Mon) 4:00 JST</span></p>
+  <h1 class="kv"><span class="kv-title"><small>Circle Event</small><span>Christmas Ranking</span></span><img src="../../../../event/circle_christmas/notice/assets/kv-storybook.webp" alt="" width="1536" height="1024" fetchpriority="high"></h1>
+  <p class="when"><span class="k">Ranking</span><span>Dec 7 (Mon) 4:00</span> to <span>Dec 21 (Mon) 0:00 JST</span></p>
 
   <div class="show">
     <div class="lights"></div>
@@ -277,9 +276,9 @@
     <div class="memo">
       <ol class="tl">
         <li><b>Dec 7 (Mon) 4:00</b><span>Event starts</span></li>
-        <li><b>Dec 21 (Mon) 0:00</b><span>BP cutoff (midnight at the start of Dec 21). Your circle's rank at this time determines its tier</span></li>
+        <li><b>Dec 21 (Mon) 0:00</b><span>Ranking ends at midnight at the start of Dec 21. Your circle's rank at this time determines its tier</span></li>
         <li><b>Dec 21 (Mon) around 0:05</b><span>Rewards are granted automatically</span></li>
-        <li><b>Dec 21 (Mon) 4:00</b><span>Event ends. The event tree and presents are available until this time</span></li>
+        <li><b>Dec 21 (Mon) 4:00</b><span>Last chance to open presents at the event tree</span></li>
       </ol>
       <p class="tz">All times are in JST.</p>
       <ul class="rules">

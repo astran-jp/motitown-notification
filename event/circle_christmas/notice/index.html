@@ -21,8 +21,7 @@
   .nb{display:inline-block}
 
   /* KV と開催期間 */
-  .kv{margin:0}
-  .kv img{width:100%}
+  .kv{margin:0;overflow:hidden;border-radius:12px;background:#f4d4b9;color:#4a3024;text-align:center}.kv-title{display:block;padding:clamp(13px,3vw,24px) 8px 5px;font-size:clamp(23px,6.5vw,43px);font-weight:800;line-height:1.15}.kv-title small{display:block;font-size:clamp(11px,3vw,15px);font-weight:700;margin-bottom:5px}.kv img{width:100%;display:block}
   .when{margin:0;padding:9px 10px 10px;background:var(--red);color:#fff;text-align:center;font-size:16px;font-weight:900;line-height:1.5;letter-spacing:.02em}
   .when span{display:inline-block;white-space:nowrap}
   .when .k{margin-right:6px;padding:1px 9px;border-radius:999px;background:#fff;color:var(--red);font-size:11px;letter-spacing:.08em;vertical-align:2px}
@@ -194,8 +193,8 @@
 <body>
 <div class="wrap">
 
-  <h1 class="kv"><img src="assets/kv.webp" alt="サークル対抗イベント クリスマスランキング" width="900" height="600"></h1>
-  <p class="when"><span class="k">開催</span><span>12/7（月）4:00</span> ～ <span>12/21（月）4:00<small>（日本時間）</small></span></p>
+  <h1 class="kv"><span class="kv-title"><small>サークル対抗イベント</small><span>クリスマスランキング</span></span><img src="assets/kv-storybook.webp" alt="" width="1536" height="1024" fetchpriority="high"></h1>
+  <p class="when"><span class="k">ランキング開催</span><span>12/7（月）4:00</span> ～ <span>12/21（月）0:00<small>（日本時間）</small></span></p>
 
   <div class="show">
     <div class="lights"></div>
@@ -277,9 +276,9 @@
     <div class="memo">
       <ol class="tl">
         <li><b>12/7（月）4:00</b><span>イベント開始</span></li>
-        <li><b>12/21（月）0:00</b><span>BP の集計はここまで。この時点の順位でティアが決まります</span></li>
+        <li><b>12/21（月）0:00</b><span>ランキング終了。この時点の順位でティアが決まります</span></li>
         <li><b>12/21（月）0:05 ごろ</b><span>報酬を自動で付与</span></li>
-        <li><b>12/21（月）4:00</b><span>イベント終了。イベントのツリーとプレゼントもここまで</span></li>
+        <li><b>12/21（月）4:00</b><span>イベントのツリーとプレゼントはここまで</span></li>
       </ol>
       <p class="tz">時刻はすべて日本時間です。</p>
       <ul class="rules">
