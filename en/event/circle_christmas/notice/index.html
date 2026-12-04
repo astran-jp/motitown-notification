@@ -70,7 +70,8 @@
   .joy li{position:relative;margin:0 0 10px;padding:14px 14px 14px 46px;border:1px solid var(--line);border-radius:16px;background:var(--bg2)}
   .joy li::before{content:"";position:absolute;left:15px;top:17px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6cf 0%,#ffcf5a 45%,#d6951a 100%)}
   .joy li:nth-child(2)::before{background:radial-gradient(circle at 35% 30%,#ffd9d9 0%,#ee5a60 45%,#b72c33 100%)}
-  .joy li:nth-child(3)::before{background:radial-gradient(circle at 35% 30%,#dcffe9 0%,#57c98a 45%,#1f8a55 100%)}
+  .joy li:nth-child(3)::before,.joy.tree li::before{background:radial-gradient(circle at 35% 30%,#dcffe9 0%,#57c98a 45%,#1f8a55 100%)}
+  .joy.tree{margin-top:14px}
   .joy h3{margin:0 0 4px;font-size:15.5px;font-weight:900;line-height:1.45}
   .joy p{margin:0;font-size:14px;line-height:1.8;color:#e6ece6}
   .joy p b{color:var(--gold)}
@@ -183,7 +184,7 @@
   .tierphotos .image{display:grid;place-items:center;height:82px;background:rgba(255,255,255,.09);overflow:hidden}
   .tierphotos img{display:block;width:100%;height:100%;max-height:82px;object-fit:contain}
   .tierphotos .landscape img{object-fit:cover}
-  .tierphotos .cover-thumb,.tierphotos .plaza-shot{height:auto;aspect-ratio:1050/557}.tierphotos .plaza-shot{aspect-ratio:1300/604}.tierphotos .cover-thumb img,.tierphotos .plaza-shot img{max-height:none;object-fit:contain}.tierphotos figure:has(.plaza-shot){grid-column:1/-1}
+  .tierphotos .cover-thumb,.tierphotos .plaza-shot{height:auto;aspect-ratio:1050/569}.tierphotos .plaza-shot{aspect-ratio:1300/969}.tierphotos .cover-thumb img,.tierphotos .plaza-shot img{max-height:none;object-fit:contain}.tierphotos figure:has(.plaza-shot){grid-column:1/-1}
   .tierphotos .stamp-pair{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1px;padding:4px;background:#f4ead5}
   .tierphotos .stamp-pair img{min-height:0;height:36px}
   .tierphotos figcaption{padding:3px 4px 5px;font-size:10.5px;line-height:1.35;color:var(--fg)}
@@ -240,10 +241,6 @@
         <h3>Each one brings the next reward</h3>
         <p>Each time you open a present, you get the next reward in your sequence. Rewards include Gems, Gem shards, customization items, and ornaments.</p>
       </li>
-      <li>
-        <h3>More BP, more festive</h3>
-        <p>The more BP your circle earns, the more festive its plaza tree becomes.</p>
-      </li>
     </ul>
     <p class="until">The event tree and presents are available until <b>Dec&nbsp;21 at 4:00 JST</b>.</p>
     <div class="first">
@@ -264,6 +261,12 @@
       <li>BP counts toward the circle you belong to when you earn it, until <b class="nb">Dec&nbsp;21 at 0:00 JST</b> (midnight at the start of Dec&nbsp;21)</li>
       <li>Your circle's rank at the BP cutoff determines its <b>tier</b> and rewards</li>
     </ol>
+    <ul class="joy tree">
+      <li>
+        <h3>More BP, more festive</h3>
+        <p>The more BP your circle earns, the more festive its plaza tree becomes.</p>
+      </li>
+    </ul>
     <p class="sub">Circles with the same BP share the same rank. Circles with zero BP and circles that disbanded before the cutoff are not ranked.</p>
   </section>
 
@@ -272,8 +275,8 @@
     <p class="sub">Higher tiers include the items from lower tiers. You get the gem amount and badge for your tier only. Everyone in the circle at the cutoff qualifies, regardless of individual BP.</p>
     <ul class="ladder">
       <li class="dia"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Diamond</b><small>Top 1%</small></span><span class="gm"><small>Gems</small><b>30</b></span><span class="tieritems">Same items, decorations and cover as Platinum, plus the Diamond badge</span></li>
-      <li class="pla"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Platinum</b><small>Top 10%</small></span><span class="gm"><small>Gems</small><b>20</b></span><span class="tieritems">Gold items and decorations plus the Circle top cover, with the Platinum badge</span><div class="tierphotos"><figure><div class="image cover-thumb"><img src="../../../../event/circle_christmas/notice/assets/cover.webp?v=3" alt="Christmas cover on the This week's BP panel of the circle top screen" width="1050" height="557" loading="lazy" decoding="async"></div><figcaption>Circle top cover<small>Decorates the This week's BP panel</small></figcaption></figure></div></li>
-      <li class="gol"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Gold</b><small>Top 30%</small></span><span class="gm"><small>Gems</small><b>12</b></span><span class="tieritems">Silver items plus the Holly Crown and plaza decoration, with the Gold badge</span><div class="tierphotos"><figure><div class="image"><img src="../../../../event/circle_christmas/notice/assets/crown.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption>Holly Crown</figcaption></figure><figure><div class="image plaza-shot"><img src="../../../../event/circle_christmas/notice/assets/plaza.webp?v=2" alt="The plaza with Christmas decorations applied" width="1300" height="604" loading="lazy" decoding="async"></div><figcaption>Plaza decoration</figcaption></figure></div></li>
+      <li class="pla"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Platinum</b><small>Top 10%</small></span><span class="gm"><small>Gems</small><b>20</b></span><span class="tieritems">Gold items and decorations plus the Circle top cover, with the Platinum badge</span><div class="tierphotos"><figure><div class="image cover-thumb"><img src="../../../../event/circle_christmas/notice/assets/cover.webp?v=4" alt="Christmas cover on the This week's BP panel of the circle top screen" width="1050" height="569" loading="lazy" decoding="async"></div><figcaption>Circle top cover<small>Decorates the This week's BP panel</small></figcaption></figure></div></li>
+      <li class="gol"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Gold</b><small>Top 30%</small></span><span class="gm"><small>Gems</small><b>12</b></span><span class="tieritems">Silver items plus the Holly Crown and plaza decoration, with the Gold badge</span><div class="tierphotos"><figure><div class="image"><img src="../../../../event/circle_christmas/notice/assets/crown.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption>Holly Crown</figcaption></figure><figure><div class="image plaza-shot"><img src="../../../../event/circle_christmas/notice/assets/plaza.webp?v=3" alt="The plaza with Christmas decorations applied" width="1300" height="969" loading="lazy" decoding="async"></div><figcaption>Plaza decoration</figcaption></figure></div></li>
       <li class="sil"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Silver</b><small>Top 50%</small></span><span class="gm"><small>Gems</small><b>6</b></span><span class="tieritems">Bronze items plus the Little Forest Snow Globe and four Christmas stickers, with the Silver badge</span><div class="tierphotos"><figure><div class="image"><img src="../../../../event/circle_christmas/notice/assets/snowglobe.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption>Little Forest Snow Globe</figcaption></figure><figure><div class="image stamp-pair"><img src="../../../../event/circle_christmas/notice/assets/stamp1.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/stamp2.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/stamp3.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="../../../../event/circle_christmas/notice/assets/stamp4.webp" alt="" width="200" height="173" loading="lazy" decoding="async"></div><figcaption>4 Christmas stickers</figcaption></figure></div></li>
       <li class="bro"><span class="bd"><img src="../../../../event/circle_christmas/notice/assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>Bronze</b><small>Top 80%</small></span><span class="gm"><small>Gems</small><b>3</b></span><span class="tieritems">Christmas Tree, Snowy Christmas Night Park background, a tree that stays in the plaza, and the Bronze badge</span><div class="tierphotos"><figure><div class="image"><img src="../../../../event/circle_christmas/notice/assets/tree.webp?v=512" alt="" width="512" height="512" loading="lazy" decoding="async"></div><figcaption>Christmas Tree</figcaption></figure><figure><div class="image landscape"><img src="../../../../event/circle_christmas/notice/assets/bg-snow.webp" alt="" width="640" height="480" loading="lazy" decoding="async"></div><figcaption>Snowy Christmas Night Park</figcaption></figure></div></li>
     </ul>
