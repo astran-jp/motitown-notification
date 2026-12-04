@@ -6,14 +6,11 @@
 3. HTML作成 — `/notification-page`
    - `{N}/draft.md` を文言ソースに `{N}/index.html` を作り、アセットを配置して表示確認
    - 続けて英語版も作る(`/notification-page` の中で `/notification-en` の手順を実行): `{N}/en.json` に英訳、`en/{N}/index.html`・英語バナー・英語一覧 `en/index.html` を生成(公開 URL は `/en/{N}/`、一覧は `/en/`)。`/notification-sql` は英語版が無いと公開しない
-4. SQL作成・公開・確認依頼 — `/notification-sql`
+4. SQL作成・公開 — `/notification-sql`
    - `sql/deployed/{N}.sql` を作り、git push で公開(main への push で Cloudflare Worker に deploy される。下の「公開の仕組み」を参照)
    - 公開urlは https://motitown.com/notification/xx/
    - git actionには、初回pushするユーザーは無視される設定がある
-   - デプロイ完了を待って、Slack `#02-develop` に確認依頼を投稿(宛先・文面は `.claude/skills/notification-sql/slack.json`)
-5. 返信の反映 — `/notification-review`
-   - Slack スレッドの返信を読んで原稿・HTMLを修正し、再公開してスレッドに報告
-6. お知らせ一覧の更新 — `/notification-list`(公開とは別タイミングで、指示されたときに実行)
+5. お知らせ一覧の更新 — `/notification-list`(公開とは別タイミングで、指示されたときに実行)
    - 直下の `index.html`(一覧)の先頭にカードを追加し、`assets/notice-{N}.webp` を置いて push
 
 スキルは `.claude/skills/` 配下。英語版の生成スクリプトは `scripts/en/`(extract.py → en.json → build.py / build_list.py)。原稿の書き手の人格は `.claude/skills/notification-draft/persona.md`(Notion の履歴書の要約)。
