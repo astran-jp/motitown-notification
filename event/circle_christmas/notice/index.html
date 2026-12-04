@@ -16,7 +16,7 @@
   *{box-sizing:border-box}html,body{margin:0;padding:0}
   html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   img{max-width:100%;height:auto;display:block}
-  body{background:var(--bg);color:var(--fg);font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;-webkit-font-smoothing:antialiased;word-break:break-word;line-height:1.75}
+  body{background:var(--bg);color:var(--fg);font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;-webkit-font-smoothing:antialiased;word-break:break-word;line-break:strict;line-height:1.75}
   .wrap{width:100%;max-width:430px;margin:0 auto;background:var(--bg);overflow:hidden}
   .nb{display:inline-block}
 
@@ -183,10 +183,20 @@
   .tierphotos .image{display:grid;place-items:center;height:82px;background:rgba(255,255,255,.09);overflow:hidden}
   .tierphotos img{display:block;width:100%;height:100%;max-height:82px;object-fit:contain}
   .tierphotos .landscape img{object-fit:cover}
-  .tierphotos .cover-thumb,.tierphotos .plaza-shot{height:auto;aspect-ratio:1050/569}.tierphotos .plaza-shot{aspect-ratio:1300/604}.tierphotos .cover-thumb img,.tierphotos .plaza-shot img{max-height:none;object-fit:contain}.tierphotos figure:has(.plaza-shot){grid-column:1/-1}
+  .tierphotos .cover-thumb,.tierphotos .plaza-shot{height:auto;aspect-ratio:1050/557}.tierphotos .plaza-shot{aspect-ratio:1300/604}.tierphotos .cover-thumb img,.tierphotos .plaza-shot img{max-height:none;object-fit:contain}.tierphotos figure:has(.plaza-shot){grid-column:1/-1}
   .tierphotos .stamp-pair{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1px;padding:4px;background:#f4ead5}
   .tierphotos .stamp-pair img{min-height:0;height:36px}
   .tierphotos figcaption{padding:3px 4px 5px;font-size:10.5px;line-height:1.35;color:var(--fg)}
+
+  .tierphotos figcaption small{display:block;margin-top:1px;font-size:9.5px;line-height:1.35;color:var(--muted)}
+
+  /* 最下部の呼びかけ */
+  .foot .orn{display:flex;align-items:flex-end;justify-content:center;margin:-4px 0 6px}
+  .foot .orn img{width:auto;height:34px}
+  .foot .orn .flip{transform:scaleX(-1)}
+  .foot .orn .bow{height:38px;margin:0 8px}
+  .foot p{margin:0}
+  .foot .route{display:inline-block;margin:2px 1px;padding:1px 11px;border:1px solid rgba(255,207,90,.7);border-radius:999px;background:rgba(255,207,90,.14);color:var(--gold);font-weight:900;white-space:nowrap}
 
 </style>
 </head>
@@ -235,7 +245,7 @@
         <p>イベント中はサークルの広場にクリスマスツリーが立ちます。サークルのBPが増えるほどツリーがにぎやかになります。</p>
       </li>
     </ul>
-    <p class="until">イベントのツリーとプレゼントは <b>12/21（月）4:00</b> までです。</p>
+    <p class="until">イベントのツリーとプレゼントは <span class="nb"><b>12/21（月）4:00</b> までです。</span></p>
     <div class="first">
       <div class="pic"><img src="assets/tower.webp" alt="" width="422" height="880" loading="lazy" decoding="async"></div>
       <div class="tx">
@@ -248,10 +258,10 @@
 
   <section class="sec" id="ranking">
     <h2>ランキングのしくみ</h2>
-    <p class="sub">所属中にためた BP の<b>合計</b>で順位が決まります。暫定順位は<b>1分ごと</b>に更新されます。</p>
+    <p class="sub">所属中にためた BP の<b>合計</b>で順位が決まります。<span class="nb">暫定順位は</span><b>1分ごと</b>に更新されます。</p>
     <ol class="steps">
       <li>サークルに入っていつもどおり学習してBPをためる</li>
-      <li>所属中にためたBPはそのとき所属している<b>サークルの得点</b>になります。集計は <b>12/21（月）0:00</b> までです</li>
+      <li>所属中にためたBPはそのとき<span class="nb">所属している</span><b>サークルの得点</b>になります。集計は <b>12/21（月）0:00</b> までです</li>
       <li>12/21（月）0:00 時点の順位で<b>ティア</b>が決まります。ティアに応じた報酬が届きます</li>
     </ol>
     <p class="sub">同じBPなら同じ順位です。集計時に合計BPが0のサークルと、解散済みのサークルは対象外です。</p>
@@ -261,11 +271,11 @@
     <h2>各ティアでもらえる報酬</h2>
     <p class="sub">上のティアには下のティアのアイテムも含まれます。原石とバッジは獲得したティアの分だけ。個人BPに関係なく集計時に所属していたメンバーが対象です。</p>
     <ul class="ladder">
-      <li class="dia"><span class="bd"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ダイヤモンド</b><small>上位 1%</small></span><span class="gm"><small>モチベイト原石</small><b>30</b></span><span class="tieritems">プラチナと同じアイテム ＋ ダイヤモンドのバッジ</span></li>
-      <li class="pla"><span class="bd"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>プラチナ</b><small>上位 10%</small></span><span class="gm"><small>モチベイト原石</small><b>20</b></span><span class="tieritems">ゴールドのアイテムと飾り ＋ 今週のBPのカバー、プラチナのバッジ</span><div class="tierphotos"><figure><div class="image cover-thumb"><img src="assets/cover.webp?v=2" alt="サークルトップの「今週のBP」に付いたクリスマスの飾り" width="1050" height="569" loading="lazy" decoding="async"></div><figcaption>今週のBPのカバー</figcaption></figure></div></li>
-      <li class="gol"><span class="bd"><img src="assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ゴールド</b><small>上位 30%</small></span><span class="gm"><small>モチベイト原石</small><b>12</b></span><span class="tieritems">シルバーのアイテム ＋ ヒイラギのかんむり・広場の飾り、ゴールドのバッジ</span><div class="tierphotos"><figure><div class="image"><img src="assets/crown.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption>ヒイラギのかんむり</figcaption></figure><figure><div class="image plaza-shot"><img src="assets/plaza.webp?v=2" alt="クリスマスの飾りを付けた広場" width="1300" height="604" loading="lazy" decoding="async"></div><figcaption>広場の飾り</figcaption></figure></div></li>
-      <li class="sil"><span class="bd"><img src="assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>シルバー</b><small>上位 50%</small></span><span class="gm"><small>モチベイト原石</small><b>6</b></span><span class="tieritems">ブロンズのアイテム ＋ スノードーム・スタンプ4種、シルバーのバッジ</span><div class="tierphotos"><figure><div class="image"><img src="assets/snowglobe.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption>小さな森のスノードーム</figcaption></figure><figure><div class="image stamp-pair"><img src="assets/stamp1.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp2.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp3.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp4.webp" alt="" width="200" height="173" loading="lazy" decoding="async"></div><figcaption>クリスマススタンプ4種</figcaption></figure></div></li>
-      <li class="bro"><span class="bd"><img src="assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ブロンズ</b><small>上位 80%</small></span><span class="gm"><small>モチベイト原石</small><b>3</b></span><span class="tieritems">ツリーの置物・雪の降る背景、広場に残るツリー、ブロンズのバッジ</span><div class="tierphotos"><figure><div class="image"><img src="assets/tree.webp?v=512" alt="" width="512" height="512" loading="lazy" decoding="async"></div><figcaption>ツリーの置物</figcaption></figure><figure><div class="image landscape"><img src="assets/bg-snow.webp" alt="" width="640" height="480" loading="lazy" decoding="async"></div><figcaption>雪の降る背景</figcaption></figure></div></li>
+      <li class="dia"><span class="bd"><img src="assets/badge-diamond.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ダイヤモンド</b><small>上位 1%</small></span><span class="gm"><small>モチベイト原石</small><b>30</b></span><span class="tieritems">プラチナと同じアイテム・飾り・カバー ＋ <span class="nb">ダイヤモンドのバッジ</span></span></li>
+      <li class="pla"><span class="bd"><img src="assets/badge-platinum.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>プラチナ</b><small>上位 10%</small></span><span class="gm"><small>モチベイト原石</small><b>20</b></span><span class="tieritems">ゴールドのアイテムと飾り ＋ サークルトップのカバー、<span class="nb">プラチナのバッジ</span></span><div class="tierphotos"><figure><div class="image cover-thumb"><img src="assets/cover.webp?v=3" alt="サークルトップの今週のBP欄に付くクリスマスのカバー" width="1050" height="557" loading="lazy" decoding="async"></div><figcaption>サークルトップのカバー<small>今週のBP欄の飾り</small></figcaption></figure></div></li>
+      <li class="gol"><span class="bd"><img src="assets/badge-gold.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ゴールド</b><small>上位 30%</small></span><span class="gm"><small>モチベイト原石</small><b>12</b></span><span class="tieritems">シルバーのアイテム ＋ ヒイラギのかんむり・<span class="nb">広場の飾り、</span><span class="nb">ゴールドのバッジ</span></span><div class="tierphotos"><figure><div class="image"><img src="assets/crown.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption><span class="nb">ヒイラギの</span><span class="nb">かんむり</span></figcaption></figure><figure><div class="image plaza-shot"><img src="assets/plaza.webp?v=2" alt="クリスマスの飾りを付けた広場" width="1300" height="604" loading="lazy" decoding="async"></div><figcaption>広場の飾り</figcaption></figure></div></li>
+      <li class="sil"><span class="bd"><img src="assets/badge-silver.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>シルバー</b><small>上位 50%</small></span><span class="gm"><small>モチベイト原石</small><b>6</b></span><span class="tieritems">ブロンズのアイテム ＋ スノードーム・スタンプ4種、<span class="nb">シルバーのバッジ</span></span><div class="tierphotos"><figure><div class="image"><img src="assets/snowglobe.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></div><figcaption>小さな森のスノードーム</figcaption></figure><figure><div class="image stamp-pair"><img src="assets/stamp1.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp2.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp3.webp" alt="" width="200" height="173" loading="lazy" decoding="async"><img src="assets/stamp4.webp" alt="" width="200" height="173" loading="lazy" decoding="async"></div><figcaption>クリスマススタンプ4種</figcaption></figure></div></li>
+      <li class="bro"><span class="bd"><img src="assets/badge-bronze.webp" alt="" width="300" height="300" loading="lazy" decoding="async"></span><span class="nm"><b>ブロンズ</b><small>上位 80%</small></span><span class="gm"><small>モチベイト原石</small><b>3</b></span><span class="tieritems">ツリーの置物・雪の降る背景、広場に残るツリー、<span class="nb">ブロンズのバッジ</span></span><div class="tierphotos"><figure><div class="image"><img src="assets/tree.webp?v=512" alt="" width="512" height="512" loading="lazy" decoding="async"></div><figcaption>ツリーの置物</figcaption></figure><figure><div class="image landscape"><img src="assets/bg-snow.webp" alt="" width="640" height="480" loading="lazy" decoding="async"></div><figcaption>雪の降る背景</figcaption></figure></div></li>
     </ul>
     <p class="sub">ブロンズ以上のサークルには、イベント後も報酬のツリーが広場に残ります。</p>
 
@@ -289,7 +299,7 @@
     </div>
   </section>
 
-  <div class="foot"><div class="lights"></div><b>サークルのみんなでツリーを飾ろう。</b>サークルに入っていない人はサークルを探して参加してみてください。</div>
+  <div class="foot"><div class="lights"></div><div class="orn" aria-hidden="true"><img src="assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"><img class="bow" src="assets/foot-bow.webp" alt="" width="112" height="104" loading="lazy" decoding="async"><img class="flip" src="assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"></div><b>サークルのみんなでツリーを飾ろう。</b><p>サークルに入っていない人は <span class="route">モチタウン → サークル</span> から参加できます。</p></div>
 
 </div>
 </body>
