@@ -5,6 +5,646 @@
  },
  "segments": [
   {
+   "tag": "h2",
+   "ja": "アイテムガチャ",
+   "en": "Item Gacha"
+  },
+  {
+   "tag": "h3",
+   "ja": "合計確率 : 70%",
+   "en": "Total drop rate: 70%"
+  },
+  {
+   "tag": "li",
+   "ja": "ブラックのキャップ",
+   "en": "Black Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "アイボリーのバケットハット",
+   "en": "Ivory Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なホワイトのたま",
+   "en": "Mysterious White Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "透明のヨーヨー",
+   "en": "Clear Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "漆黒リーフカー",
+   "en": "Jet Black Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "イエローのキャップ",
+   "en": "Yellow Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "ブルーのキャップ",
+   "en": "Blue Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "レッドのキャップ",
+   "en": "Red Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "ブラウンのキャップ",
+   "en": "Brown Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "グリーンのキャップ",
+   "en": "Green Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "パープルのキャップ",
+   "en": "Purple Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "ライトブルーのキャップ",
+   "en": "Light Blue Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "ピンクのキャップ",
+   "en": "Pink Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "オレンジのキャップ",
+   "en": "Orange Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "レッドのバケットハット",
+   "en": "Red Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "オレンジのバケットハット",
+   "en": "Orange Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "イエローのバケットハット",
+   "en": "Yellow Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "ピンクのバケットハット",
+   "en": "Pink Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "イエローグリーンのバケットハット",
+   "en": "Yellow-Green Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "アイスブルーのバケットハット",
+   "en": "Ice Blue Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "ネイビーのバケットハット",
+   "en": "Navy Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "パープルのバケットハット",
+   "en": "Purple Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "ブラウンのバケットハット",
+   "en": "Brown Bucket Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なレッドのたま",
+   "en": "Mysterious Red Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なオレンジのたま",
+   "en": "Mysterious Orange Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なイエローのたま",
+   "en": "Mysterious Yellow Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なピンクのたま",
+   "en": "Mysterious Pink Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なイエローグリーンのたま",
+   "en": "Mysterious Yellow-Green Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なライトブルーのたま",
+   "en": "Mysterious Light Blue Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なブルーのたま",
+   "en": "Mysterious Blue Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なパープルのたま",
+   "en": "Mysterious Purple Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "不思議なブラックのたま",
+   "en": "Mysterious Black Orb"
+  },
+  {
+   "tag": "li",
+   "ja": "赤のヨーヨー",
+   "en": "Red Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "オレンジのヨーヨー",
+   "en": "Orange Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "黄色のヨーヨー",
+   "en": "Yellow Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "ピンクのヨーヨー",
+   "en": "Pink Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "緑のヨーヨー",
+   "en": "Green Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "水色のヨーヨー",
+   "en": "Light Blue Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "青のヨーヨー",
+   "en": "Blue Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "パープルのヨーヨー",
+   "en": "Purple Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "ブラウンのヨーヨー",
+   "en": "Brown Yo-Yo Balloon"
+  },
+  {
+   "tag": "li",
+   "ja": "はやてのリーフカー",
+   "en": "Swift Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "げんきなリーフカー",
+   "en": "Cheerful Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "かがやくリーフカー",
+   "en": "Shining Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "なかよしリーフカー",
+   "en": "Friendship Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "いぶきのリーフカー",
+   "en": "Breath of Nature Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "あおぞらリーフカー",
+   "en": "Blue Sky Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "りりしいリーフカー",
+   "en": "Gallant Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "なぞめくリーフカー",
+   "en": "Mysterious Leaf Car"
+  },
+  {
+   "tag": "li",
+   "ja": "たくましいリーフカー",
+   "en": "Sturdy Leaf Car"
+  },
+  {
+   "tag": "h3",
+   "ja": "合計確率 : 20%",
+   "en": "Total drop rate: 20%"
+  },
+  {
+   "tag": "li",
+   "ja": "探偵キャップ",
+   "en": "Detective Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "あったかロシア帽",
+   "en": "Cozy Ushanka"
+  },
+  {
+   "tag": "li",
+   "ja": "ブルーのリボン",
+   "en": "Blue Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "ポテトチップス",
+   "en": "Potato Chips"
+  },
+  {
+   "tag": "li",
+   "ja": "応援団長の赤いはた",
+   "en": "Cheer Captain's Red Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "パウダーブルー望遠鏡",
+   "en": "Powder Blue Telescope"
+  },
+  {
+   "tag": "li",
+   "ja": "おめかしスミレフラワーカー",
+   "en": "Dressy Violet Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "ときめきギフトリボン",
+   "en": "Heartbeat Gift Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "マリーゴールドリボン",
+   "en": "Marigold Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "ひらひらバタフライリボン",
+   "en": "Fluttering Butterfly Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "ふわふわシュガーリボン",
+   "en": "Fluffy Sugar Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "クローバーリボン",
+   "en": "Clover Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "シルクリボン",
+   "en": "Silk Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "夜空のリボン",
+   "en": "Night Sky Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "魅惑のすみれリボン",
+   "en": "Enchanting Violet Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "愛されショコラリボン",
+   "en": "Beloved Chocolate Ribbon"
+  },
+  {
+   "tag": "li",
+   "ja": "チェリーレッドのはた",
+   "en": "Cherry Red Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "だんらん灯火オレンジのはた",
+   "en": "Hearth Orange Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "さくらピンクのはた",
+   "en": "Sakura Pink Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "スターイエローのはた",
+   "en": "Star Yellow Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "新緑のはた",
+   "en": "Fresh Green Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "スプリングブルーのはた",
+   "en": "Spring Blue Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "水平線ブルーのはた",
+   "en": "Horizon Blue Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "おとぎのパープルのはた",
+   "en": "Fairy Tale Purple Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "栄光ロマンブラウンのはた",
+   "en": "Glory Brown Flag"
+  },
+  {
+   "tag": "li",
+   "ja": "冒険レッド望遠鏡",
+   "en": "Adventure Red Telescope"
+  },
+  {
+   "tag": "li",
+   "ja": "ハッピーオレンジ望遠鏡",
+   "en": "Happy Orange Telescope"
+  },
+  {
+   "tag": "li",
+   "ja": "キラキライエロー望遠鏡",
+   "en": "Sparkle Yellow Telescope"
+  },
+  {
+   "tag": "li",
+   "ja": "なかよしピンクスコープ",
+   "en": "Friendship Pink Scope"
+  },
+  {
+   "tag": "li",
+   "ja": "そよ風スカイスコープ",
+   "en": "Breeze Sky Scope"
+  },
+  {
+   "tag": "li",
+   "ja": "森のわかばスコープ",
+   "en": "Forest Leaf Scope"
+  },
+  {
+   "tag": "li",
+   "ja": "満天ブルー望遠鏡",
+   "en": "Starry Blue Telescope"
+  },
+  {
+   "tag": "li",
+   "ja": "銀河パープルスコープ",
+   "en": "Galaxy Purple Scope"
+  },
+  {
+   "tag": "li",
+   "ja": "ひみつブラウン望遠鏡",
+   "en": "Secret Brown Telescope"
+  },
+  {
+   "tag": "li",
+   "ja": "情熱レッドフラワーカー",
+   "en": "Passion Red Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "夕暮れピーチフラワーカー",
+   "en": "Sunset Peach Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "ゆめかわピンクフラワーカー",
+   "en": "Dreamy Pink Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "ひだまりレモンフラワーカー",
+   "en": "Sunny Lemon Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "そよ風スカイフラワーカー",
+   "en": "Breeze Sky Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "若葉ライムフラワーカー",
+   "en": "Fresh Lime Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "ネモフィラフラワーカー",
+   "en": "Nemophila Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "アメジストフラワーカー",
+   "en": "Amethyst Flower Car"
+  },
+  {
+   "tag": "li",
+   "ja": "モカブラウンフラワーカー",
+   "en": "Mocha Brown Flower Car"
+  },
+  {
+   "tag": "h3",
+   "ja": "合計確率 : 8%",
+   "en": "Total drop rate: 8%"
+  },
+  {
+   "tag": "li",
+   "ja": "パールリボンベレー帽",
+   "en": "Pearl Ribbon Beret"
+  },
+  {
+   "tag": "li",
+   "ja": "麦わら帽子",
+   "en": "Straw Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "お水",
+   "en": "Bottled Water"
+  },
+  {
+   "tag": "li",
+   "ja": "カゴバッグ",
+   "en": "Basket Bag"
+  },
+  {
+   "tag": "li",
+   "ja": "モチベアの赤い本",
+   "en": "MotiBear's Red Book"
+  },
+  {
+   "tag": "li",
+   "ja": "ギアドーザー",
+   "en": "Gear Dozer"
+  },
+  {
+   "tag": "h3",
+   "ja": "合計確率 : 2%",
+   "en": "Total drop rate: 2%"
+  },
+  {
+   "tag": "li",
+   "ja": "角帽",
+   "en": "Graduation Cap"
+  },
+  {
+   "tag": "li",
+   "ja": "幼稚園生の帽子",
+   "en": "Kindergarten Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "タブレット",
+   "en": "Tablet"
+  },
+  {
+   "tag": "li",
+   "ja": "ピンクのうきわ",
+   "en": "Pink Swim Ring"
+  },
+  {
+   "tag": "li",
+   "ja": "ブルーのうきわ",
+   "en": "Blue Swim Ring"
+  },
+  {
+   "tag": "li",
+   "ja": "木のボート",
+   "en": "Wooden Boat"
+  },
+  {
+   "tag": "li",
+   "ja": "カエルの王さま",
+   "en": "Frog King"
+  },
+  {
+   "tag": "li",
+   "ja": "サメにガブッ！",
+   "en": "Shark Bite"
+  },
+  {
+   "tag": "li",
+   "ja": "にぎり寿司",
+   "en": "Nigiri Sushi"
+  },
+  {
+   "tag": "li",
+   "ja": "タコがしがみつく",
+   "en": "Clinging Octopus"
+  },
+  {
+   "tag": "li",
+   "ja": "カニのぼうし",
+   "en": "Crab Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "大魔女のとんがり帽子",
+   "en": "Grand Witch Hat"
+  },
+  {
+   "tag": "li",
+   "ja": "骨つき肉",
+   "en": "Meat on a Bone"
+  },
+  {
+   "tag": "li",
+   "ja": "相棒のフクロウ",
+   "en": "Owl Companion"
+  },
+  {
+   "tag": "li",
+   "ja": "七段アイス",
+   "en": "Seven-Scoop Ice Cream"
+  },
+  {
+   "tag": "li",
+   "ja": "ゴムのニワトリ",
+   "en": "Rubber Chicken"
+  },
+  {
+   "tag": "li",
+   "ja": "空飛ぶじゅうたん",
+   "en": "Flying Carpet"
+  },
+  {
+   "tag": "li",
+   "ja": "急がないカタツムリ",
+   "en": "Leisurely Snail"
+  },
+  {
+   "tag": "li",
+   "ja": "暴走トロッコ",
+   "en": "Runaway Minecart"
+  },
+  {
+   "tag": "li",
+   "ja": "巨大アヒル",
+   "en": "Giant Rubber Duck"
+  },
+  {
+   "tag": "li",
+   "ja": "どんぶらこの桃",
+   "en": "Floating Peach"
+  },
+  {
+   "tag": "li",
+   "ja": "空飛ぶふろおけ",
+   "en": "Flying Wooden Tub"
+  },
+  {
+   "tag": "li",
+   "ja": "スイカの舟",
+   "en": "Watermelon Boat"
+  },
+  {
+   "tag": "li",
+   "ja": "竜牙の大剣",
+   "en": "Dragon Fang Greatsword"
+  },
+  {
    "tag": "attr:content",
    "ja": "アイテムガチャ 排出率",
    "en": "Gacha Drop Rates (Item)"

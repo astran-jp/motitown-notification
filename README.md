@@ -173,6 +173,18 @@ main に push すれば日本語版・英語版の両方に反映される。HTM
 - 英語版 `en/information/maintenance-time/index.html` は他の英語ページと同じく `information/maintenance-time/en.json` から
   `python3 scripts/en/build.py information/maintenance-time` で生成する。日本語版の本文を変えたときだけ作り直す
 
+# アイテムガチャの排出率ページ (`/information/gacha-drop/item/`・`/premium-item/`)
+
+アプリのアイテムガチャの「排出率」から開くページ。並べるアイテムと合計確率は motitan-api の抽選と同じ定義から作るので、手で書き換えない。
+
+```bash
+python3 scripts/gacha_drop_items.py <motitan-api のルート>
+```
+
+- アイテム: `tools/generate_sql/internal/characterdef/item_entries.go` で way が `gem-gacha`（item）/ `premium-gem-gacha`（premium-item）のもの。名前は日本語版が `Name`、英語版が `NameEN`
+- 合計確率: `domain/character/item_gacha.go` の `NewItemGachaPossibilities`（レアリティごと。同じレアリティの中は等確率）
+- 日本語版 `index.html`・`en.json`・英語版 `en/…/index.html` をまとめて書き直す。ガチャのアイテム・名前・確率が motitan-api の本番（main）で変わったら、その main で回して push する
+
 # 公開の仕組み (Cloudflare Workers)
 
 `https://motitown.com/notification/*` は、このリポジトリの内容を静的アセットとして同梱した Cloudflare Worker が配信する。

@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- 移植元: https://motitan-notification.astran.jp/information/gacha-drop/premium-item (STUDIO) -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -9,61 +8,208 @@
 <meta property="og:title" content="Gacha Drop Rates (Premium Item)">
 <meta property="og:type" content="article">
 <link rel="icon" type="image/png" href="/favicon.png">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 html,body{margin:0;padding:0;background:#fff;}
-@keyframes loading-spin-9f7266e2 { 
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(1turn); }
-}
-.StudioCanvas { height: auto; min-height: 100dvh; display: flex; }
-.StudioCanvas > .sd { min-height: 100dvh; overflow: clip; }
-:where(.render-canvas), :where(.render-canvas) a, :where(.render-canvas) abbr, :where(.render-canvas) address, :where(.render-canvas) article, :where(.render-canvas) aside, :where(.render-canvas) audio, :where(.render-canvas) b, :where(.render-canvas) blockquote, :where(.render-canvas) button, :where(.render-canvas) canvas, :where(.render-canvas) caption, :where(.render-canvas) cite, :where(.render-canvas) code, :where(.render-canvas) dd, :where(.render-canvas) del, :where(.render-canvas) details, :where(.render-canvas) dfn, :where(.render-canvas) div, :where(.render-canvas) dl, :where(.render-canvas) dt, :where(.render-canvas) em, :where(.render-canvas) fieldset, :where(.render-canvas) figcaption, :where(.render-canvas) figure, :where(.render-canvas) footer, :where(.render-canvas) form, :where(.render-canvas) h1, :where(.render-canvas) h2, :where(.render-canvas) h3, :where(.render-canvas) h4, :where(.render-canvas) h5, :where(.render-canvas) h6, :where(.render-canvas) header, :where(.render-canvas) hgroup, :where(.render-canvas) i, :where(.render-canvas) iframe, :where(.render-canvas) img, :where(.render-canvas) input, :where(.render-canvas) ins, :where(.render-canvas) kbd, :where(.render-canvas) label, :where(.render-canvas) legend, :where(.render-canvas) li, :where(.render-canvas) loop-box, :where(.render-canvas) main, :where(.render-canvas) mark, :where(.render-canvas) menu, :where(.render-canvas) nav, :where(.render-canvas) object, :where(.render-canvas) ol, :where(.render-canvas) p, :where(.render-canvas) pre, :where(.render-canvas) q, :where(.render-canvas) samp, :where(.render-canvas) section, :where(.render-canvas) select, :where(.render-canvas) small, :where(.render-canvas) span, :where(.render-canvas) strong, :where(.render-canvas) sub, :where(.render-canvas) summary, :where(.render-canvas) sup, :where(.render-canvas) table, :where(.render-canvas) tbody, :where(.render-canvas) td, :where(.render-canvas) textarea, :where(.render-canvas) tfoot, :where(.render-canvas) th, :where(.render-canvas) thead, :where(.render-canvas) time, :where(.render-canvas) tr, :where(.render-canvas) ul, :where(.render-canvas) var, :where(.render-canvas) video { -webkit-font-smoothing: antialiased; box-sizing: border-box; color: rgb(51, 51, 51); word-spacing: 1px; backface-visibility: hidden; border: 0px; margin: 0px; padding: 0px; font-family: sans-serif; line-height: 1; text-decoration: none; list-style: none; transition: 0.3s cubic-bezier(0.4, 0.4, 0, 1); }
-:where(.render-canvas) .sd { z-index: 0; pointer-events: all; flex-flow: column; flex: 0 0 auto; align-content: center; align-items: center; max-width: 100%; display: flex; position: relative; }
-:where(.render-canvas) .sd::-webkit-scrollbar { display: none; }
-:where(.render-canvas) .sd, :where(.render-canvas) .sd.richText * { transition-property: all, --g-angle, --g-color-0, --g-position-0, --g-color-1, --g-position-1, --g-color-2, --g-position-2, --g-color-3, --g-position-3, --g-color-4, --g-position-4, --g-color-5, --g-position-5, --g-color-6, --g-position-6, --g-color-7, --g-position-7, --g-color-8, --g-position-8, --g-color-9, --g-position-9, --g-color-10, --g-position-10, --g-color-11, --g-position-11; }
-:where(.render-canvas) .sd.text, :where(.render-canvas) .sd:where(.icon) { word-break: break-word; overflow-wrap: anywhere; flex-direction: row; place-content: center; align-items: center; display: flex; overflow: visible; }
-:where(.render-canvas) .sd:where(.icon.fa) { display: inline-flex; }
-:where(.render-canvas) .sd:where(.icon.material-symbols) { font-variation-settings: "FILL" var(--symbol-fill,0),"wght" var(--symbol-weight,400); justify-content: center; align-items: center; min-width: 1em; min-height: 1em; font-style: normal; display: flex; }
-.sd[data-s-9b2feb27-a603-4266-838b-2e7984bce93f] { place-content: center flex-start; align-items: center; background: rgb(255, 255, 255); border-radius: 0px; flex-flow: column; height: 100%; margin: 0px; opacity: 1; padding: 0px; width: 100%; max-width: 100%; }
-@media screen and (max-width: 450px) {
-.sd[data-s-9b2feb27-a603-4266-838b-2e7984bce93f] { padding: 0px 0px 24px; }
-}
-.sd[data-s-45cd8583-4f7e-4f65-a9e7-7a2859df2eea] { height: auto; width: 776px; max-width: 100%; }
-@media screen and (max-width: 840px) {
-.sd[data-s-45cd8583-4f7e-4f65-a9e7-7a2859df2eea] { height: auto; margin: 0px; width: 102%; max-width: 102%; }
-}
-@media screen and (max-width: 450px) {
-.sd[data-s-45cd8583-4f7e-4f65-a9e7-7a2859df2eea] { height: auto; width: 102%; }
-}
-:root { --s-color-9bb18529: rgb(248, 248, 248); --s-color-eaa3a4fd: #c7c7c7ff; --s-color-30a8e2c3: #0d4962ff; --s-color-f0adf6b3: #199de8ff; --s-font-c58edbc8: Lato; --s-font-89af1dd3: 'Noto Sans'; --s-font-f88811e0: Inter,'Noto Sans'; }
-:where(.render-canvas) .tiles{display:flex;flex-direction:column;align-items:stretch;}
-:where(.render-canvas) .tiles>img{display:block;width:100%;height:auto;max-width:100%;}
 
-</style>
-<style>
-.en-text{box-sizing:border-box;width:100%;max-width:900px;margin:0 auto;padding:20px 6%;font-family:'Noto Sans',sans-serif;font-size:16px;line-height:1.7;color:#16394f;text-align:left;background:#fff;}
-.en-text h2{font-size:1.35em;font-weight:800;margin:1.2em 0 .5em;line-height:1.35;color:inherit;}
-.en-text h3{font-size:1.1em;font-weight:800;margin:1.1em 0 .4em;line-height:1.4;color:inherit;}
-.en-text p{margin:.6em 0;line-height:1.7;color:inherit;font-size:1em;}
-.en-text ul,.en-text ol{margin:.6em 0 .6em 1.3em;padding:0;}
-.en-text li{margin:.35em 0;line-height:1.6;list-style:disc;color:inherit;font-size:1em;}
-.en-text ol li{list-style:decimal;}
-.en-text table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.95em;}
-.en-text th,.en-text td{border:1px solid #d5e3ec;padding:8px 10px;text-align:left;line-height:1.5;color:inherit;}
-.en-text th{background:#e6f4fc;font-weight:700;}
-.en-text strong{font-weight:800;color:inherit;}
-.en-text .note{font-size:.88em;color:#5b6b75;}
-.en-text .panel{background:#e4f3fd;border-radius:16px;padding:14px 18px;margin:14px 0;}
-.en-text .panel h3{margin-top:.2em;color:#1d9bf0;}
-.en-text ul.cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;margin-left:0;}
-.en-text ul.cols li{list-style:none;margin:0;}
+.drop{box-sizing:border-box;width:100%;max-width:900px;margin:0 auto;padding:28px 5% 48px;background:#fff;font-family:'Noto Sans',sans-serif;color:#003d3b;text-align:left;}
+.drop h2{margin:0 0 18px;font-size:28px;font-weight:800;line-height:1.3;color:#013649;}
+.drop .panel{background:#e0f3fd;border-radius:18px;padding:16px 22px 20px;margin:0 0 18px;}
+.drop h3{margin:0 0 14px;font-size:22px;font-weight:800;line-height:1.3;color:#0082c1;}
+.drop ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin:0;padding:0;list-style:none;}
+.drop li{margin:0;font-size:18px;font-weight:700;line-height:1.45;color:#003d3b;}
+@media (max-width:560px){
+  .drop{padding:20px 16px 36px;}
+  .drop h2{font-size:22px;}
+  .drop h3{font-size:18px;}
+  .drop li{font-size:15px;}
+  .drop ul{gap:6px 14px;}
+}
+
 </style>
 </head>
 <body>
-<div class="render-canvas"><div class="StudioCanvas">
-<div class="sd appear" data-s-9b2feb27-a603-4266-838b-2e7984bce93f=""><div class="sd tiles" data-s-45cd8583-4f7e-4f65-a9e7-7a2859df2eea=""><div class="en-text"><h2>Premium Item Gacha</h2><div class="panel"><h3>Total drop rate: 68.5%</h3><ul class="cols"><li>Yellow Cap</li><li>Black Cap</li><li>Blue Cap</li><li>Red Cap</li><li>Green Cap</li><li>Brown Cap</li><li>Purple Cap</li><li>Light Blue Cap</li><li>Orange Cap</li><li>Pink Cap</li><li>Ivory Bucket Hat</li><li>Brown Bucket Hat</li><li>Red Bucket Hat</li><li>Orange Bucket Hat</li><li>Pink Bucket Hat</li><li>Yellow Bucket Hat</li><li>Yellow-Green Bucket Hat</li><li>Ice Blue Bucket Hat</li><li>Navy Bucket Hat</li><li>Purple Bucket Hat</li><li>Mysterious White Orb</li><li>Mysterious Black Orb</li><li>Mysterious Red Orb</li><li>Mysterious Orange Orb</li><li>Mysterious Yellow Orb</li><li>Mysterious Yellow-Green Orb</li><li>Mysterious Light Blue Orb</li><li>Mysterious Pink Orb</li><li>Mysterious Purple Orb</li><li>Mysterious Blue Orb</li><li>Clear Yo-Yo</li><li>Brown Yo-Yo</li><li>Purple Yo-Yo</li><li>Red Yo-Yo</li><li>Orange Yo-Yo</li><li>Yellow Yo-Yo</li><li>Green Yo-Yo</li><li>Pink Yo-Yo</li><li>Light Blue Yo-Yo</li><li>Blue Yo-Yo</li><li>Swift Leaf Car</li><li>Shining Leaf Car</li><li>Lively Leaf Car</li><li>Friendly Leaf Car</li><li>Blue Sky Leaf Car</li><li>Vigor Leaf Car</li><li>Gallant Leaf Car</li><li>Enigmatic Leaf Car</li><li>Sturdy Leaf Car</li><li>Jet-Black Leaf Car</li></ul></div><div class="panel"><h3>Total drop rate: 20%</h3><ul class="cols"><li>Detective Cap</li><li>Potato Chips</li><li>Warm Russian Hat</li><li>Blue Ribbon</li><li>Sweetheart Gift Ribbon</li><li>Marigold Ribbon</li><li>Fluttering Butterfly Ribbon</li><li>Fluffy Sugar Ribbon</li><li>Clover Ribbon</li><li>Silk Ribbon</li><li>Night Sky Ribbon</li><li>Enchanting Violet Ribbon</li><li>Beloved Chocolat Ribbon</li><li>Cherry Red Flag</li><li>Cozy Lantern Orange Flag</li><li>Star Yellow Flag</li><li>Fresh Green Flag</li><li>Sakura Pink Flag</li><li>Spring Blue Flag</li><li>Horizon Blue Flag</li><li>Fairy-Tale Purple Flag</li><li>Glory Romance Brown Flag</li><li>Cheer Captain&#x27;s Red Flag</li><li>Powder Blue Telescope</li><li>Adventure Red Telescope</li><li>Happy Orange Telescope</li><li>Friendly Pink Scope</li><li>Sparkly Yellow Telescope</li><li>Breeze Sky Scope</li><li>Forest Sprout Scope</li><li>Galaxy Purple Scope</li><li>Starry Blue Telescope</li><li>Secret Brown Telescope</li><li>Dressy Violet Flower Car</li><li>Sunset Peach Flower Car</li><li>Passion Red Flower Car</li><li>Yumekawa Pink Flower Car (Powder Pink)</li><li>Breeze Sky Flower Car</li><li>Sunny Lemon Flower Car</li><li>Sprout Lime Flower Car</li><li>Nemophila Flower Car</li><li>Mocha Brown Flower Car</li><li>Amethyst Flower Car</li></ul></div><div class="panel"><h3>Total drop rate: 8%</h3><ul class="cols"><li>Pearl Ribbon Beret</li><li>Straw Hat</li><li>Water</li><li>Book</li><li>Gear Dozer</li><li>Basket Bag</li></ul></div><div class="panel"><h3>Total drop rate: 2%</h3><ul class="cols"><li>Graduation Cap</li><li>Tablet</li><li>Kindergarten Hat</li><li>Pink Swim Ring</li><li>Blue Swim Ring</li><li>Wooden Boat</li></ul></div><div class="panel"><h3>Total drop rate: 1%</h3><ul class="cols"><li>Santa Hat</li><li>Candy Cane</li><li>School Bag with Bat Charm</li><li>School Bag</li><li>Cat-Ear Cap</li><li>Spaceship</li></ul></div><div class="panel"><h3>Total drop rate: 0.5%</h3><ul class="cols"><li>Leaf</li></ul></div></div></div></div><!-- -->
-</div></div>
-
+<main class="drop">
+<h2>Premium Item Gacha</h2>
+<section class="panel">
+<h3>Total drop rate: 68.5%</h3>
+<ul>
+<li>Black Cap</li>
+<li>Ivory Bucket Hat</li>
+<li>Mysterious White Orb</li>
+<li>Clear Yo-Yo Balloon</li>
+<li>Jet Black Leaf Car</li>
+<li>Yellow Cap</li>
+<li>Blue Cap</li>
+<li>Red Cap</li>
+<li>Brown Cap</li>
+<li>Green Cap</li>
+<li>Purple Cap</li>
+<li>Light Blue Cap</li>
+<li>Pink Cap</li>
+<li>Orange Cap</li>
+<li>Red Bucket Hat</li>
+<li>Orange Bucket Hat</li>
+<li>Yellow Bucket Hat</li>
+<li>Pink Bucket Hat</li>
+<li>Yellow-Green Bucket Hat</li>
+<li>Ice Blue Bucket Hat</li>
+<li>Navy Bucket Hat</li>
+<li>Purple Bucket Hat</li>
+<li>Brown Bucket Hat</li>
+<li>Mysterious Red Orb</li>
+<li>Mysterious Orange Orb</li>
+<li>Mysterious Yellow Orb</li>
+<li>Mysterious Pink Orb</li>
+<li>Mysterious Yellow-Green Orb</li>
+<li>Mysterious Light Blue Orb</li>
+<li>Mysterious Blue Orb</li>
+<li>Mysterious Purple Orb</li>
+<li>Mysterious Black Orb</li>
+<li>Red Yo-Yo Balloon</li>
+<li>Orange Yo-Yo Balloon</li>
+<li>Yellow Yo-Yo Balloon</li>
+<li>Pink Yo-Yo Balloon</li>
+<li>Green Yo-Yo Balloon</li>
+<li>Light Blue Yo-Yo Balloon</li>
+<li>Blue Yo-Yo Balloon</li>
+<li>Purple Yo-Yo Balloon</li>
+<li>Brown Yo-Yo Balloon</li>
+<li>Swift Leaf Car</li>
+<li>Cheerful Leaf Car</li>
+<li>Shining Leaf Car</li>
+<li>Friendship Leaf Car</li>
+<li>Breath of Nature Leaf Car</li>
+<li>Blue Sky Leaf Car</li>
+<li>Gallant Leaf Car</li>
+<li>Mysterious Leaf Car</li>
+<li>Sturdy Leaf Car</li>
+</ul>
+</section>
+<section class="panel">
+<h3>Total drop rate: 20%</h3>
+<ul>
+<li>Detective Cap</li>
+<li>Cozy Ushanka</li>
+<li>Blue Ribbon</li>
+<li>Potato Chips</li>
+<li>Cheer Captain's Red Flag</li>
+<li>Powder Blue Telescope</li>
+<li>Dressy Violet Flower Car</li>
+<li>Heartbeat Gift Ribbon</li>
+<li>Marigold Ribbon</li>
+<li>Fluttering Butterfly Ribbon</li>
+<li>Fluffy Sugar Ribbon</li>
+<li>Clover Ribbon</li>
+<li>Silk Ribbon</li>
+<li>Night Sky Ribbon</li>
+<li>Enchanting Violet Ribbon</li>
+<li>Beloved Chocolate Ribbon</li>
+<li>Cherry Red Flag</li>
+<li>Hearth Orange Flag</li>
+<li>Sakura Pink Flag</li>
+<li>Star Yellow Flag</li>
+<li>Fresh Green Flag</li>
+<li>Spring Blue Flag</li>
+<li>Horizon Blue Flag</li>
+<li>Fairy Tale Purple Flag</li>
+<li>Glory Brown Flag</li>
+<li>Adventure Red Telescope</li>
+<li>Happy Orange Telescope</li>
+<li>Sparkle Yellow Telescope</li>
+<li>Friendship Pink Scope</li>
+<li>Breeze Sky Scope</li>
+<li>Forest Leaf Scope</li>
+<li>Starry Blue Telescope</li>
+<li>Galaxy Purple Scope</li>
+<li>Secret Brown Telescope</li>
+<li>Passion Red Flower Car</li>
+<li>Sunset Peach Flower Car</li>
+<li>Dreamy Pink Flower Car</li>
+<li>Sunny Lemon Flower Car</li>
+<li>Breeze Sky Flower Car</li>
+<li>Fresh Lime Flower Car</li>
+<li>Nemophila Flower Car</li>
+<li>Amethyst Flower Car</li>
+<li>Mocha Brown Flower Car</li>
+</ul>
+</section>
+<section class="panel">
+<h3>Total drop rate: 8%</h3>
+<ul>
+<li>Pearl Ribbon Beret</li>
+<li>Straw Hat</li>
+<li>Bottled Water</li>
+<li>Basket Bag</li>
+<li>MotiBear's Red Book</li>
+<li>Gear Dozer</li>
+</ul>
+</section>
+<section class="panel">
+<h3>Total drop rate: 2%</h3>
+<ul>
+<li>Graduation Cap</li>
+<li>Kindergarten Hat</li>
+<li>Tablet</li>
+<li>Pink Swim Ring</li>
+<li>Blue Swim Ring</li>
+<li>Wooden Boat</li>
+<li>Frog King</li>
+<li>Shark Bite</li>
+<li>Nigiri Sushi</li>
+<li>Clinging Octopus</li>
+<li>Crab Hat</li>
+<li>Grand Witch Hat</li>
+<li>Meat on a Bone</li>
+<li>Owl Companion</li>
+<li>Seven-Scoop Ice Cream</li>
+<li>Rubber Chicken</li>
+<li>Flying Carpet</li>
+<li>Leisurely Snail</li>
+<li>Runaway Minecart</li>
+<li>Giant Rubber Duck</li>
+<li>Floating Peach</li>
+<li>Flying Wooden Tub</li>
+<li>Watermelon Boat</li>
+<li>Dragon Fang Greatsword</li>
+</ul>
+</section>
+<section class="panel">
+<h3>Total drop rate: 1%</h3>
+<ul>
+<li>Santa Hat</li>
+<li>Candy Cane</li>
+<li>School Bag with Bat Charm</li>
+<li>Simple School Bag</li>
+<li>Cat Ear Cap</li>
+<li>Spaceship</li>
+<li>Fresh Tuna</li>
+<li>Millennium Helmet</li>
+<li>T-Rex Skull</li>
+<li>Golden Pharaoh Mask</li>
+<li>Sun God Headdress</li>
+<li>Great Oni Helmet</li>
+<li>Ice Queen Crown</li>
+<li>Mammoth Skull</li>
+<li>Grim Reaper Scythe</li>
+<li>Azure Dragon Naginata</li>
+<li>Demon Lord Greatsword</li>
+<li>Flying Throne</li>
+<li>Giant Robot Hand</li>
+<li>Golden Mikoshi</li>
+<li>Clockwork Mobile Fortress</li>
+<li>Sun Ship</li>
+<li>Thunder God Cloud</li>
+</ul>
+</section>
+<section class="panel">
+<h3>Total drop rate: 0.5%</h3>
+<ul>
+<li>MotiBear's Leaf</li>
+</ul>
+</section>
+</main>
 </body>
 </html>
