@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- 移植元: https://motitan-notification.astran.jp/information/gacha-drop/item (STUDIO) -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -9,43 +8,174 @@
 <meta property="og:title" content="アイテムガチャ 排出率">
 <meta property="og:type" content="article">
 <link rel="icon" type="image/png" href="/favicon.png">
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 html,body{margin:0;padding:0;background:#fff;}
-@keyframes loading-spin-9f7266e2 { 
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(1turn); }
+
+.drop{box-sizing:border-box;width:100%;max-width:900px;margin:0 auto;padding:28px 5% 48px;background:#fff;font-family:'Noto Sans JP',sans-serif;color:#003d3b;text-align:left;}
+.drop h2{margin:0 0 18px;font-size:28px;font-weight:800;line-height:1.3;color:#013649;}
+.drop .panel{background:#e0f3fd;border-radius:18px;padding:16px 22px 20px;margin:0 0 18px;}
+.drop h3{margin:0 0 14px;font-size:22px;font-weight:800;line-height:1.3;color:#0082c1;}
+.drop ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin:0;padding:0;list-style:none;}
+.drop li{margin:0;font-size:18px;font-weight:700;line-height:1.45;color:#003d3b;}
+@media (max-width:560px){
+  .drop{padding:20px 16px 36px;}
+  .drop h2{font-size:22px;}
+  .drop h3{font-size:18px;}
+  .drop li{font-size:15px;}
+  .drop ul{gap:6px 14px;}
 }
-.StudioCanvas { height: auto; min-height: 100dvh; display: flex; }
-.StudioCanvas > .sd { min-height: 100dvh; overflow: clip; }
-:where(.render-canvas), :where(.render-canvas) a, :where(.render-canvas) abbr, :where(.render-canvas) address, :where(.render-canvas) article, :where(.render-canvas) aside, :where(.render-canvas) audio, :where(.render-canvas) b, :where(.render-canvas) blockquote, :where(.render-canvas) button, :where(.render-canvas) canvas, :where(.render-canvas) caption, :where(.render-canvas) cite, :where(.render-canvas) code, :where(.render-canvas) dd, :where(.render-canvas) del, :where(.render-canvas) details, :where(.render-canvas) dfn, :where(.render-canvas) div, :where(.render-canvas) dl, :where(.render-canvas) dt, :where(.render-canvas) em, :where(.render-canvas) fieldset, :where(.render-canvas) figcaption, :where(.render-canvas) figure, :where(.render-canvas) footer, :where(.render-canvas) form, :where(.render-canvas) h1, :where(.render-canvas) h2, :where(.render-canvas) h3, :where(.render-canvas) h4, :where(.render-canvas) h5, :where(.render-canvas) h6, :where(.render-canvas) header, :where(.render-canvas) hgroup, :where(.render-canvas) i, :where(.render-canvas) iframe, :where(.render-canvas) img, :where(.render-canvas) input, :where(.render-canvas) ins, :where(.render-canvas) kbd, :where(.render-canvas) label, :where(.render-canvas) legend, :where(.render-canvas) li, :where(.render-canvas) loop-box, :where(.render-canvas) main, :where(.render-canvas) mark, :where(.render-canvas) menu, :where(.render-canvas) nav, :where(.render-canvas) object, :where(.render-canvas) ol, :where(.render-canvas) p, :where(.render-canvas) pre, :where(.render-canvas) q, :where(.render-canvas) samp, :where(.render-canvas) section, :where(.render-canvas) select, :where(.render-canvas) small, :where(.render-canvas) span, :where(.render-canvas) strong, :where(.render-canvas) sub, :where(.render-canvas) summary, :where(.render-canvas) sup, :where(.render-canvas) table, :where(.render-canvas) tbody, :where(.render-canvas) td, :where(.render-canvas) textarea, :where(.render-canvas) tfoot, :where(.render-canvas) th, :where(.render-canvas) thead, :where(.render-canvas) time, :where(.render-canvas) tr, :where(.render-canvas) ul, :where(.render-canvas) var, :where(.render-canvas) video { -webkit-font-smoothing: antialiased; box-sizing: border-box; color: rgb(51, 51, 51); word-spacing: 1px; backface-visibility: hidden; border: 0px; margin: 0px; padding: 0px; font-family: sans-serif; line-height: 1; text-decoration: none; list-style: none; transition: 0.3s cubic-bezier(0.4, 0.4, 0, 1); }
-:where(.render-canvas) .sd { z-index: 0; pointer-events: all; flex-flow: column; flex: 0 0 auto; align-content: center; align-items: center; max-width: 100%; display: flex; position: relative; }
-:where(.render-canvas) .sd::-webkit-scrollbar { display: none; }
-:where(.render-canvas) .sd, :where(.render-canvas) .sd.richText * { transition-property: all, --g-angle, --g-color-0, --g-position-0, --g-color-1, --g-position-1, --g-color-2, --g-position-2, --g-color-3, --g-position-3, --g-color-4, --g-position-4, --g-color-5, --g-position-5, --g-color-6, --g-position-6, --g-color-7, --g-position-7, --g-color-8, --g-position-8, --g-color-9, --g-position-9, --g-color-10, --g-position-10, --g-color-11, --g-position-11; }
-:where(.render-canvas) .sd.text, :where(.render-canvas) .sd:where(.icon) { word-break: break-word; overflow-wrap: anywhere; flex-direction: row; place-content: center; align-items: center; display: flex; overflow: visible; }
-:where(.render-canvas) .sd:where(.icon.fa) { display: inline-flex; }
-:where(.render-canvas) .sd:where(.icon.material-symbols) { font-variation-settings: "FILL" var(--symbol-fill,0),"wght" var(--symbol-weight,400); justify-content: center; align-items: center; min-width: 1em; min-height: 1em; font-style: normal; display: flex; }
-.sd[data-s-ab7ca7e8-9d9a-4124-9b63-3dbc5df9699f] { place-content: center flex-start; align-items: center; background: rgb(255, 255, 255); border-radius: 0px; flex-flow: column; height: 100%; margin: 0px; opacity: 1; padding: 0px; width: 100%; max-width: 100%; }
-@media screen and (max-width: 450px) {
-.sd[data-s-ab7ca7e8-9d9a-4124-9b63-3dbc5df9699f] { padding: 0px; }
-}
-.sd[data-s-66ed1c58-a0af-4b70-85c2-09f703c28fee] { height: auto; width: 776px; max-width: 100%; }
-@media screen and (max-width: 840px) {
-.sd[data-s-66ed1c58-a0af-4b70-85c2-09f703c28fee] { height: auto; margin: 0px; width: 102%; max-width: 102%; }
-}
-@media screen and (max-width: 450px) {
-.sd[data-s-66ed1c58-a0af-4b70-85c2-09f703c28fee] { height: auto; width: 103%; max-width: 103%; }
-}
-:root { --s-color-9bb18529: rgb(248, 248, 248); --s-color-eaa3a4fd: #c7c7c7ff; --s-color-30a8e2c3: #0d4962ff; --s-color-f0adf6b3: #199de8ff; --s-font-c58edbc8: Lato; --s-font-89af1dd3: 'Noto Sans JP'; --s-font-f88811e0: Inter,'Noto Sans JP'; }
-:where(.render-canvas) .tiles{display:flex;flex-direction:column;align-items:stretch;}
-:where(.render-canvas) .tiles>img{display:block;width:100%;height:auto;max-width:100%;}
 
 </style>
 </head>
 <body>
-<div class="render-canvas"><div class="StudioCanvas">
-<div class="sd appear" data-s-ab7ca7e8-9d9a-4124-9b63-3dbc5df9699f=""><div class="sd tiles" data-s-66ed1c58-a0af-4b70-85c2-09f703c28fee=""><img alt="" decoding="async" height="1513" src="assets/01-933e209d-1.webp" width="900"/><img alt="" decoding="async" height="1513" loading="lazy" src="assets/01-933e209d-2.webp" width="900"/><img alt="" decoding="async" height="1511" loading="lazy" src="assets/01-933e209d-3.webp" width="900"/></div></div><!-- -->
-</div></div>
-
+<main class="drop">
+<h2>アイテムガチャ</h2>
+<section class="panel">
+<h3>合計確率 : 70%</h3>
+<ul>
+<li>ブラックのキャップ</li>
+<li>アイボリーのバケットハット</li>
+<li>不思議なホワイトのたま</li>
+<li>透明のヨーヨー</li>
+<li>漆黒リーフカー</li>
+<li>イエローのキャップ</li>
+<li>ブルーのキャップ</li>
+<li>レッドのキャップ</li>
+<li>ブラウンのキャップ</li>
+<li>グリーンのキャップ</li>
+<li>パープルのキャップ</li>
+<li>ライトブルーのキャップ</li>
+<li>ピンクのキャップ</li>
+<li>オレンジのキャップ</li>
+<li>レッドのバケットハット</li>
+<li>オレンジのバケットハット</li>
+<li>イエローのバケットハット</li>
+<li>ピンクのバケットハット</li>
+<li>イエローグリーンのバケットハット</li>
+<li>アイスブルーのバケットハット</li>
+<li>ネイビーのバケットハット</li>
+<li>パープルのバケットハット</li>
+<li>ブラウンのバケットハット</li>
+<li>不思議なレッドのたま</li>
+<li>不思議なオレンジのたま</li>
+<li>不思議なイエローのたま</li>
+<li>不思議なピンクのたま</li>
+<li>不思議なイエローグリーンのたま</li>
+<li>不思議なライトブルーのたま</li>
+<li>不思議なブルーのたま</li>
+<li>不思議なパープルのたま</li>
+<li>不思議なブラックのたま</li>
+<li>赤のヨーヨー</li>
+<li>オレンジのヨーヨー</li>
+<li>黄色のヨーヨー</li>
+<li>ピンクのヨーヨー</li>
+<li>緑のヨーヨー</li>
+<li>水色のヨーヨー</li>
+<li>青のヨーヨー</li>
+<li>パープルのヨーヨー</li>
+<li>ブラウンのヨーヨー</li>
+<li>はやてのリーフカー</li>
+<li>げんきなリーフカー</li>
+<li>かがやくリーフカー</li>
+<li>なかよしリーフカー</li>
+<li>いぶきのリーフカー</li>
+<li>あおぞらリーフカー</li>
+<li>りりしいリーフカー</li>
+<li>なぞめくリーフカー</li>
+<li>たくましいリーフカー</li>
+</ul>
+</section>
+<section class="panel">
+<h3>合計確率 : 20%</h3>
+<ul>
+<li>探偵キャップ</li>
+<li>あったかロシア帽</li>
+<li>ブルーのリボン</li>
+<li>ポテトチップス</li>
+<li>応援団長の赤いはた</li>
+<li>パウダーブルー望遠鏡</li>
+<li>おめかしスミレフラワーカー</li>
+<li>ときめきギフトリボン</li>
+<li>マリーゴールドリボン</li>
+<li>ひらひらバタフライリボン</li>
+<li>ふわふわシュガーリボン</li>
+<li>クローバーリボン</li>
+<li>シルクリボン</li>
+<li>夜空のリボン</li>
+<li>魅惑のすみれリボン</li>
+<li>愛されショコラリボン</li>
+<li>チェリーレッドのはた</li>
+<li>だんらん灯火オレンジのはた</li>
+<li>さくらピンクのはた</li>
+<li>スターイエローのはた</li>
+<li>新緑のはた</li>
+<li>スプリングブルーのはた</li>
+<li>水平線ブルーのはた</li>
+<li>おとぎのパープルのはた</li>
+<li>栄光ロマンブラウンのはた</li>
+<li>冒険レッド望遠鏡</li>
+<li>ハッピーオレンジ望遠鏡</li>
+<li>キラキライエロー望遠鏡</li>
+<li>なかよしピンクスコープ</li>
+<li>そよ風スカイスコープ</li>
+<li>森のわかばスコープ</li>
+<li>満天ブルー望遠鏡</li>
+<li>銀河パープルスコープ</li>
+<li>ひみつブラウン望遠鏡</li>
+<li>情熱レッドフラワーカー</li>
+<li>夕暮れピーチフラワーカー</li>
+<li>ゆめかわピンクフラワーカー</li>
+<li>ひだまりレモンフラワーカー</li>
+<li>そよ風スカイフラワーカー</li>
+<li>若葉ライムフラワーカー</li>
+<li>ネモフィラフラワーカー</li>
+<li>アメジストフラワーカー</li>
+<li>モカブラウンフラワーカー</li>
+</ul>
+</section>
+<section class="panel">
+<h3>合計確率 : 8%</h3>
+<ul>
+<li>パールリボンベレー帽</li>
+<li>麦わら帽子</li>
+<li>お水</li>
+<li>カゴバッグ</li>
+<li>モチベアの赤い本</li>
+<li>ギアドーザー</li>
+</ul>
+</section>
+<section class="panel">
+<h3>合計確率 : 2%</h3>
+<ul>
+<li>角帽</li>
+<li>幼稚園生の帽子</li>
+<li>タブレット</li>
+<li>ピンクのうきわ</li>
+<li>ブルーのうきわ</li>
+<li>木のボート</li>
+<li>カエルの王さま</li>
+<li>サメにガブッ！</li>
+<li>にぎり寿司</li>
+<li>タコがしがみつく</li>
+<li>カニのぼうし</li>
+<li>大魔女のとんがり帽子</li>
+<li>骨つき肉</li>
+<li>相棒のフクロウ</li>
+<li>七段アイス</li>
+<li>ゴムのニワトリ</li>
+<li>空飛ぶじゅうたん</li>
+<li>急がないカタツムリ</li>
+<li>暴走トロッコ</li>
+<li>巨大アヒル</li>
+<li>どんぶらこの桃</li>
+<li>空飛ぶふろおけ</li>
+<li>スイカの舟</li>
+<li>竜牙の大剣</li>
+</ul>
+</section>
+</main>
 </body>
 </html>
