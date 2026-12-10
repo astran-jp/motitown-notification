@@ -304,13 +304,14 @@
     </div>
   </section>
 
-  <div class="foot"><div class="lights"></div><div class="orn" aria-hidden="true"><img src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"><img class="bow" src="../../../../event/circle_christmas/notice/assets/foot-bow.webp" alt="" width="112" height="104" loading="lazy" decoding="async"><img class="flip" src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"></div><b>Decorate the tree with your circle!</b><p>Not in a circle yet? Go to <span class="route">MotiTown → Circle</span> <span class="nb">to join one.</span></p><button type="button" class="open" id="open-circle" hidden>Open Circle</button></div>
+  <div class="foot"><div class="lights"></div><div class="orn" aria-hidden="true"><img src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"><img class="bow" src="../../../../event/circle_christmas/notice/assets/foot-bow.webp" alt="" width="112" height="104" loading="lazy" decoding="async"><img class="flip" src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"></div><b>Decorate the tree with your circle!</b><p id="circle-route">Not in a circle yet? Go to <span class="route">MotiTown → Circle</span> <span class="nb">to join one.</span></p><button type="button" class="open" id="open-circle" hidden>Open Circle</button></div>
 
 </div>
 <script>
 (function(){
   var button = document.getElementById("open-circle");
   if (new URLSearchParams(location.search).get("circle_entry") !== "1") return;
+  document.getElementById("circle-route").hidden = true;
   button.hidden = false;
   button.addEventListener("click", function(){
     button.disabled = true;
