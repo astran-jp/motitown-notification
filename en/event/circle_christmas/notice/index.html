@@ -197,6 +197,8 @@
   .foot .orn .flip{transform:scaleX(-1)}
   .foot .orn .bow{height:38px;margin:0 8px}
   .foot p{margin:0}
+  .foot .open{display:block;margin:20px auto 0;padding:13px 40px;border:0;border-radius:999px;background:var(--gold);color:#3b2100;font:inherit;font-size:16px;font-weight:900;line-height:1.5}
+  .foot .open[hidden]{display:none}
   .foot .route{display:inline-block;margin:2px 1px;padding:1px 11px;border:1px solid rgba(255,207,90,.7);border-radius:999px;background:rgba(255,207,90,.14);color:var(--gold);font-weight:900;white-space:nowrap}
 
 </style>
@@ -302,8 +304,21 @@
     </div>
   </section>
 
-  <div class="foot"><div class="lights"></div><div class="orn" aria-hidden="true"><img src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"><img class="bow" src="../../../../event/circle_christmas/notice/assets/foot-bow.webp" alt="" width="112" height="104" loading="lazy" decoding="async"><img class="flip" src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"></div><b>Decorate the tree with your circle!</b><p>Not in a circle yet? Go to <span class="route">MotiTown → Circle</span> <span class="nb">to join one.</span></p></div>
+  <div class="foot"><div class="lights"></div><div class="orn" aria-hidden="true"><img src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"><img class="bow" src="../../../../event/circle_christmas/notice/assets/foot-bow.webp" alt="" width="112" height="104" loading="lazy" decoding="async"><img class="flip" src="../../../../event/circle_christmas/notice/assets/foot-holly.webp" alt="" width="120" height="100" loading="lazy" decoding="async"></div><b>Decorate the tree with your circle!</b><p id="circle-route">Not in a circle yet? Go to <span class="route">MotiTown → Circle</span> <span class="nb">to join one.</span></p><button type="button" class="open" id="open-circle" hidden>Open Circle</button></div>
 
 </div>
+<script>
+(function(){
+  var button = document.getElementById("open-circle");
+  if (new URLSearchParams(location.search).get("circle_entry") !== "1") return;
+  document.getElementById("circle-route").hidden = true;
+  button.hidden = false;
+  button.addEventListener("click", function(){
+    button.disabled = true;
+    if (window.Unity && window.Unity.call) window.Unity.call("circle_entry");
+    else location.href = "unity:circle_entry";
+  });
+})();
+</script>
 </body>
 </html>
