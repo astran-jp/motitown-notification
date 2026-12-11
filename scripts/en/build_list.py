@@ -21,6 +21,7 @@ HEAD = {"お知らせ｜モチタウン": "Announcements | Motitown", "お知ら
 # 一覧に載せる外部ページ(ブログ記事など)。英語版が無いのでリンク先はそのまま、タイトルだけ英語にする。
 # サムネイルは en/assets/ に同名の英語版があればそちら
 EXTERNAL = {
+    "https://motitown.com/blog/release-13-4-0-talk/": "v13.4.0 Update<br/>More Natural Talk &amp; MotiBear Teacher",
     "https://motitown.com/blog/release-13-4-0-town/": "v13.4.0 Update<br/>Walkable 3D MotiTown &amp; Word Race",
     "https://motitown.com/blog/release-13-3-0/": "v13.3.0 Update<br/>Wordbook Sharing, iPad &amp; Christmas Event",
     "https://motitown.com/blog/release-13-2-0/": "v13.2.0 Update<br/>Other Meanings, Phrase Park &amp; Shop",
